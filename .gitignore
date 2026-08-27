@@ -55,3 +55,18 @@ __pycache__/
 New folder/
 .vscode/
 .idea/
+
+# ---------------------------------------------------------------
+#  Identite de l'auteur et documents qui la portent
+# ---------------------------------------------------------------
+# Le depot est public. Le papier affiche nom et adresse de l'auteur en
+# en-tete, comme le veut le format d'une publication : il reste donc hors
+# du depot, ainsi que le fichier d'identite que lit B3_papier.py.
+# Le script, lui, est publie et retombe sur un auteur generique.
+analyse/papier_auteur.json
+livrables/papier_*.pdf
+# Les figures du papier, elles, sont conservees : elles illustrent l'etude
+# de cas et ne sont PAS regenerables depuis le depot, les photographies
+# d'origine (.npy) n'y figurant pas. 0,6 Mo au total.
+!livrables/papier_fig*.png
+!livrables/papier_fig*.jpg

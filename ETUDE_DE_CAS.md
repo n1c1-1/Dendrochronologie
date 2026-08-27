@@ -35,6 +35,11 @@ reprises de charpente sont nombreuses en Périgord à cette période.
 | largeur moyenne | — | 3,8 – 5 mm | 1,24 mm | 3,55 mm |
 | **dernier cerne** | indatable | indatable | **1439** | **1439** |
 
+![Les deux poutres datées et leurs rayons](livrables/papier_fig1_poutres.jpg)
+
+*Les deux poutres datées, avec les rayons mesurés. Cercle creux : la moelle.
+Disque plein : l'extrémité du rayon mesuré.*
+
 ---
 
 ## Les deux échecs
@@ -130,6 +135,11 @@ Pris isolément, les rayons 1455 et 1459 donnent 1441 et 1482. Le premier est à
 deux ans du résultat, le second est une fausse piste que la moyenne écarte
 avec une avance de 7,3 contre 1,9.
 
+![Largeurs de cernes mesurées](livrables/papier_fig2_series.png)
+
+*Largeurs de cernes depuis la moelle. En noir, la série moyenne après
+alignement des rayons.*
+
 ### Les chronologies qui concordent
 
 Les neuf séries du Lot qui s'accordent avec la moyenne des trois rayons au
@@ -146,6 +156,12 @@ calage 1439, classées par *t* :
 Ces sites sont à 60 km (Cahors) et 62 km (Cabrerets) de la bâtisse.
 
 ---
+
+![Balayage et superposition](livrables/papier_fig3_datation.png)
+
+*À gauche, le score de calage sur l'ensemble du référentiel : le maximum tombe
+en 1439. À droite, la série de la poutre 4 superposée à la chronologie la plus
+concordante.*
 
 ## Ce que valent ces dates
 
