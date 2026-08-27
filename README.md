@@ -1,175 +1,469 @@
-# Datation par dendrochronologie de poutres anciennes
+# Dendro — dater le bois par ses cernes
 
-Datation de quatre poutres de chêne d'une bâtisse de Dordogne (24480), à
-partir de photographies et du référentiel de chêne du Lot. Tout est fait en
-Python : développement des images, mesure des cernes dans une interface
-dédiée, puis calage sur le référentiel.
+Outil libre de datation dendrochronologique : mesurer les cernes d'une pièce
+de bois sur photographies, puis les caler sur un référentiel pour obtenir des
+dates à l'année.
 
-La bâtisse comporte un corps du XVIIe siècle et un corps du XIIe/XIIIe.
+Tout se fait en Python, sur un ordinateur ordinaire, à partir de photos prises
+à l'appareil numérique. **Un référentiel de 271 chronologies de chêne est
+inclus** — voir [la base fournie](#la-base-fournie) pour ses auteurs et sa
+portée géographique.
 
-> **Vous découvrez la dendrochronologie, ou vous voulez dater vos propres
-> bois ?** Commencez par le **[GUIDE.md](GUIDE.md)** : ce qu'est la méthode,
-> comment elle fonctionne, ses limites, la portée géographique des
-> référentiels fournis, puis l'installation et l'usage détaillé de l'outil.
-
----
-
-## Résultats
-
-| poutre | cernes mesurés | résultat | confiance |
-|---|---|---|---|
-| 1 (`sample`) | — | **indatable** : surface détruite à la tronçonneuse, aucun signal de cerne exploitable | — |
-| 2 (`sample02`) | ~40–45 | **indatable** : trop peu de cernes, chêne poussé vite (3,8–5 mm) | — |
-| 3 (`sample03`) | 74, deux rayons | dernier cerne **1439**, série 1367–1439 | 2 séries concordantes, GLK 68 %, *t* 4,46 |
-| 4 (`sample04`) | 35, trois rayons | dernier cerne **1439**, série 1406–1439 | 9 séries concordantes, GLK 70,8 %, *t* 7,07 |
-
-**Deux poutres de deux corps de bâtiment différents, mesurées séparément,
-tombent sur la même année.** Abattage estimé vers 1455 (fourchette
-1445–1475) une fois l'aubier pris en compte — troisième quart du XVe siècle,
-juste après la fin de la guerre de Cent Ans dans la région.
-
-Le détail, y compris ce qui pourrait être faux, est dans
-[RESULTAT_POUTRE4.md](RESULTAT_POUTRE4.md),
-[RESULTAT_DATATION.md](RESULTAT_DATATION.md) et
-[RESULTAT_POUTRE2.md](RESULTAT_POUTRE2.md).
-
-### Ce que valent ces dates
-
-Elles sont données avec leur incertitude, mesurée et non estimée à vue :
-
-- **Fiabilité de la méthode à 35 cernes : 52 %.** Mesurée en faisant dater
-  60 morceaux de 35 cernes prélevés dans le référentiel lui-même, site
-  d'origine exclu. À 74 cernes : 75 %.
-- **Test de hasard.** 200 à 500 séries de substitution — même spectre de
-  croissance, calage détruit — sont datées par la même méthode. Pour la série
-  moyenne de la poutre 4, seules 5 % atteignent un aussi bon score.
-- **1439 est une année attractive** : le référentiel du Lot y est le plus
-  fourni (90 séries couvrantes contre 13 en médiane), et le hasard y tombe
-  4 % du temps au lieu de 0,6 %.
-
-Conclusion honnête : deux chances sur trois que 1439 soit juste. C'est bien
-au-dessus du hasard, et en deçà d'une datation professionnelle publiée.
+> Une étude de cas complète — quatre poutres d'une bâtisse du Périgord, avec
+> ses réussites et ses échecs — est dans **[ETUDE_DE_CAS.md](ETUDE_DE_CAS.md)**.
 
 ---
 
-## Le référentiel est inclus
+## Ce que fait l'outil
 
-Les datations s'appuient sur **46DENDRO** : 271 séries de chêne du Lot,
-1013–1893, mesurées par **Christophe Perrault** et **Olivier Girardclos**
-(laboratoire CEDRE, Besançon) pour l'**Inventaire général du patrimoine
-culturel de la Région Midi-Pyrénées**.
+- **développe et fusionne** les photographies : plusieurs éclairages combinés
+  en une image où les cernes sont lisibles partout ;
+- **déroule un rayon** de la moelle vers l'écorce en une bande droite ;
+- **pré-détecte les cernes**, que vous corrigez à la souris ;
+- **date la série** sur le référentiel, en donnant les années candidates, la
+  liste nominative des chronologies qui concordent, et une mesure de ce que
+  vaut le résultat ;
+- **exporte** les mesures en CSV et au format Tucson.
 
-Ces données sont publiques et leurs métadonnées TRiDaS demandent la citation
-des auteurs. Elles sont donc redistribuées ici, dans `referentiel/46DENDRO/`,
-avec le détail des 27 chantiers, leurs auteurs et leurs notices d'inventaire
-dans **[referentiel/SOURCES.md](referentiel/SOURCES.md)**.
+**Sommaire** — [la dendrochronologie](#la-dendrochronologie-en-bref) ·
+[la méthode](#comment-loutil-sy-prend) ·
+[les limites](#ce-que-la-méthode-ne-peut-pas-faire) ·
+[la base fournie](#la-base-fournie) · [installation](#installation) ·
+[utilisation](#utilisation) · [lire un résultat](#lire-un-résultat)
 
-> Merci de citer les auteurs. Données publiques, justification de la
+---
+
+## La dendrochronologie en bref
+
+Un chêne fabrique un cerne par an. Large les bonnes années, étroit les
+mauvaises : sa largeur dépend de la pluie, de la chaleur, de la durée de la
+saison de croissance. **Les fluctuations du climat laissent donc une marque
+dans la croissance de l'arbre**, et cette marque se lit en mesurant les cernes.
+
+L'idée décisive tient en une phrase : **tous les arbres d'une même région
+vivent les mêmes années**. Une sécheresse marque tous les chênes du canton.
+Leurs suites de cernes ne sont pas identiques — chaque arbre a son sol, sa
+lumière, ses voisins — mais elles montent et descendent ensemble.
+
+Cette suite de largeurs se comporte alors comme un code-barres. Si l'on
+dispose d'un référentiel calé sur les années réelles, construit à partir de
+bois dont les dates sont connues, on fait glisser le code-barres d'une pièce
+inconnue le long du référentiel jusqu'à la position où les deux coïncident.
+Cette position **donne l'année de chaque cerne**.
+
+C'est la seule méthode de datation archéologique qui atteigne l'année exacte.
+Le carbone 14, à côté, donne une fourchette de plusieurs décennies.
+
+### Du dernier cerne à la date d'abattage
+
+Trouver l'année du dernier cerne mesuré ne suffit pas : entre ce cerne et
+l'abattage, il manque en général du bois.
+
+- **L'aubier** est la zone claire et tendre à l'extérieur du tronc, encore
+  vivante quand l'arbre est coupé. Les charpentiers l'enlevaient souvent : il
+  pourrit et attire les insectes. En France, un chêne en porte **4 à 34
+  cernes, médiane 15**.
+- **L'écorce**, si elle subsiste, signifie que le dernier cerne présent est le
+  dernier de la vie de l'arbre : l'abattage est alors daté à l'année, parfois
+  à la saison.
+
+D'où quatre niveaux de réponse, du plus fort au plus faible :
+
+| ce qu'on observe sur la pièce | ce qu'on peut dire |
+|---|---|
+| écorce conservée | abattage à l'année près |
+| aubier complet | abattage à quelques années près |
+| aubier partiel | fourchette : dernier cerne + 4 à + 34 ans |
+| aubier enlevé à l'équarrissage | **terminus post quem** seulement : l'abattage est postérieur, sans limite haute |
+
+Et l'abattage n'est pas la construction : le bois de charpente était mis en
+œuvre vert, dans l'année ou les deux ans. Un bois réemployé, en revanche, peut
+être bien plus vieux que le mur qui le porte.
+
+---
+
+## Comment l'outil s'y prend
+
+### On ne compare pas les largeurs brutes
+
+Un jeune arbre fait des cernes larges, un vieil arbre des cernes étroits :
+c'est la tendance d'âge, et elle n'a rien à voir avec le climat. Comparer les
+largeurs telles quelles reviendrait surtout à comparer des âges.
+
+On **indexe** donc la série pour ne garder que la variation d'une année à
+l'autre. L'outil utilise l'indice `diflog` : la différence première du
+logarithme des largeurs, autrement dit de combien de pour cent le cerne a
+changé par rapport au précédent. La tendance d'âge, lente, disparaît ; le
+signal climatique, rapide, reste.
+
+Cet indice a été retenu après comparaison avec quatre autres
+(Baillie-Pilcher, spline, ratio sur 5 ans) par validation croisée sur le
+référentiel : c'est celui qui date juste le plus souvent.
+
+### Deux mesures d'accord
+
+À chaque position d'essai, la ressemblance est mesurée de deux façons
+complémentaires :
+
+- le ***t* de Baillie-Pilcher**, une corrélation transformée pour tenir compte
+  du nombre d'années comparées ; on considère traditionnellement que 3,5 est
+  un seuil de significativité ;
+- la **Gleichläufigkeit** (« marche parallèle », GLK), le pourcentage d'années
+  où les deux séries évoluent dans le même sens ; au-dessus de 62 %, l'accord
+  est jugé significatif.
+
+### On compte les concordances plutôt que de chercher le meilleur *t*
+
+C'est le point où les datations amateur dérapent le plus souvent. Sur une
+série courte, **un *t* élevé isolé se produit très fréquemment par hasard** :
+en essayant 850 positions contre 271 chronologies, on finit toujours par
+trouver un beau chiffre quelque part.
+
+La parade est d'exiger qu'**un même calage fasse concorder plusieurs
+chronologies à la fois**. La bonne position n'est pas celle qui donne le
+meilleur *t*, c'est celle où plusieurs arbres d'origines différentes tombent
+d'accord ensemble.
+
+### Plusieurs rayons valent bien mieux qu'un
+
+Mesurer deux ou trois rayons du même tronc n'est pas une précaution
+bureaucratique, c'est ce qui fait basculer un résultat.
+
+D'abord parce que leur accord **contrôle le comptage**. Les décalages entre
+paires doivent se refermer : si le rayon A est décalé de 6 cernes par rapport
+à B, et de 2 par rapport à C, alors B et C doivent l'être de 4. Un triangle
+qui ne se referme pas signale un cerne oublié ou compté deux fois. L'outil
+vérifie cette cohérence et l'affiche.
+
+Ensuite parce que la moyenne annule le bruit de lecture propre à chaque rayon.
+L'effet est considérable : il n'est pas rare qu'une série indatable seule
+devienne datable une fois moyennée avec deux autres.
+
+### Vérifier que ce n'est pas du hasard
+
+L'outil fabrique des **séries de substitution** : on conserve le spectre de la
+série mesurée — donc son allure de croissance, son autocorrélation — mais on
+détruit tout calage possible en randomisant les phases. Ces fausses séries
+sont datées par la même méthode, et l'on compte combien font aussi bien que la
+vraie.
+
+Si 40 % du hasard fait aussi bien, le résultat ne vaut rien. Si 5 % y
+arrivent, il commence à valoir quelque chose. **C'est cette mesure, et non le
+*t*, qui dit ce que vaut une datation.**
+
+---
+
+## Ce que la méthode ne peut pas faire
+
+### Il faut assez de cernes
+
+C'est la limite principale. En dessous de 50 cernes la datation devient
+hasardeuse, en dessous de 30 elle est illusoire. Ce n'est pas une opinion :
+l'outil le mesure, en faisant redater des morceaux prélevés dans le
+référentiel lui-même, site d'origine exclu.
+
+| longueur de la série | datations justes à ±1 an |
+|---|---|
+| 35 cernes | **52 %** |
+| 74 cernes | **75 %** |
+
+À 35 cernes, c'est à peine mieux que pile ou face. Les laboratoires exigent en
+général **50 cernes minimum**, et préfèrent 80.
+
+### Il faut que le bois soit lisible
+
+Une surface de tronçonneuse détruit le signal : les stries de la chaîne
+imitent des cernes et les vrais cernes disparaissent. Il faut une coupe
+**poncée**, au grain fin, perpendiculaire à l'axe.
+
+Attention aussi aux **rayons ligneux** du chêne, ces lignes claires radiales,
+perpendiculaires aux cernes. Les prendre pour des cernes fait compter le
+double.
+
+### Il faut que l'arbre ait poussé lentement
+
+Un chêne de haie, poussé vite et seul, réagit surtout à son voisinage
+immédiat, pas au climat régional : son signal est pauvre. Les arbres de
+futaie, en concurrence, sont les meilleurs enregistreurs.
+
+### Certains cernes manquent ou trompent
+
+- **Cerne absent** : une année assez mauvaise pour que l'arbre ne forme rien
+  sur ce rayon. Décale tout le comptage d'un an.
+- **Faux cerne** : un arrêt de croissance en cours d'été, suivi d'une reprise,
+  qui imite une limite de cerne.
+- **Bois de réaction**, nœuds, blessures : localement, la croissance ne suit
+  plus le climat.
+
+Encore une raison de mesurer plusieurs rayons : un cerne absent sur l'un est
+presque toujours présent sur l'autre.
+
+### La portée géographique est limitée
+
+Le signal étant climatique, il est **régional**. Une chronologie du Quercy ne
+date pas une charpente alsacienne. Voir [la base fournie](#la-base-fournie).
+
+### La profondeur du référentiel crée des mirages
+
+Un référentiel n'est pas également fourni sur toute sa durée. Les époques bien
+couvertes attirent mécaniquement les concordances : le hasard y tombe plus
+souvent qu'ailleurs. C'est une réserve à énoncer avec le résultat, pas à
+cacher — l'outil affiche le nombre de chronologies couvrantes à chaque calage.
+
+### Ce qu'une date ne dit pas
+
+Dater le bois n'est pas dater le bâtiment. Un remploi, une reprise de
+charpente, une poutre achetée d'occasion : autant de raisons pour qu'un bois
+ancien se trouve dans un mur récent. La date est un fait ; son interprétation
+demande le bâti.
+
+---
+
+## La base fournie
+
+### 46DENDRO — chênes du Lot
+
+**271 chronologies de chêne, 1013 – 1893**, dans `referentiel/46DENDRO/`.
+
+> Mesurées par **Christophe Perrault** (27 chantiers) et **Olivier
+> Girardclos** (12 chantiers), laboratoire **CEDRE, Besançon**, pour
+> l'**Inventaire général du patrimoine culturel de la Région Midi-Pyrénées**.
+
+Les métadonnées TRiDaS livrées avec les données portent la mention :
+
+> « Merci de citer les auteurs. Données publiques, justification de la
 > construction et de la datation des chronologies sur
-> patrimoines.midipyrenees.fr
+> patrimoines.midipyrenees.fr »
 
-Le corpus est cherché dans `referentiel/46DENDRO/`, ou à l'emplacement
-indiqué par la variable d'environnement `DENDRO_CORPUS`. Un **corpus
-synthétique** est également versionné dans `analyse/corpus_test/` : il permet
-de lancer les tests sans le vrai référentiel, mais évidemment pas de dater
-une vraie poutre.
+Ces données sont donc redistribuées ici, et **la citation est due** à tout
+réutilisateur. Le détail chantier par chantier, avec les liens vers les
+notices d'inventaire, est dans
+**[referentiel/SOURCES.md](referentiel/SOURCES.md)**.
 
----
+Les chantiers sont principalement des maisons et immeubles de Cahors, des
+granges à charpente « cruck » du Quercy, et le château de Cabrerets.
 
-## Prise en main
+### Où cette base est-elle utilisable ?
+
+Les 27 sites se répartissent dans un rayon de **53 km autour de Cahors**
+(44,5 N — 1,5 E), sur les communes de Cabrerets, Cahors, Capdenac-le-Haut,
+Cours, Figeac, Floirac, Lacam-d'Ourcet, Salviac, Saint-Médard et Uzech.
+
+Elle convient donc au **Lot et à ses voisins immédiats** : Quercy, Périgord,
+Agenais, Rouergue occidental, Bas-Limousin — des pays qui partagent le même
+climat océanique dégradé et ne sont séparés par aucune barrière.
+
+Ordres de grandeur, à moduler selon le relief :
+
+| distance au référentiel | ce qu'on peut en attendre |
+|---|---|
+| moins de 100 km, même climat | conditions idéales |
+| 100 à 300 km, même zone climatique | utilisable, corrélations plus faibles |
+| 300 à 600 km | à vérifier ; comparer plusieurs référentiels |
+| au-delà, ou barrière climatique | ne pas dater dessus |
+
+Pour situer votre chantier :
 
 ```bash
-pip install numpy scipy matplotlib pillow rawpy scikit-image
-
-python analyse/test_dendro.py      # vérifie la chaîne (22 tests)
-python analyse/74_gui.py           # l'interface de mesure et de datation
+python analyse/B1_distances.py 44.84 0.92     # votre latitude, longitude
 ```
 
-L'interface enchaîne quatre écrans :
+**Si votre bois vient d'ailleurs en France**, cette base ne conviendra
+probablement pas. Cherchez une chronologie régionale — Inventaire général du
+patrimoine de votre région, laboratoire CEDRE, ou l'ITRDB — et pointez
+`DENDRO_CORPUS` dessus.
 
-0. **Jeux d'images** — préparer un dossier de photos, ou reprendre un travail.
-   Vous désignez à la main les vues à fusionner et celle qui porte la règle.
-1. **Vue d'ensemble** — deux clics pour le centre de l'arbre et le bout du
-   rayon ; calibration de l'échelle sur la vue à la règle.
-2. **Le rayon déroulé** — pré-détection des cernes, puis correction à la
-   souris. Les cernes douteux se marquent, la datation en tient compte.
-3. **Datation** — combinaison des rayons, années candidates, **liste
-   nominative des séries du référentiel qui concordent**, courbe superposée,
-   test de hasard en tâche de fond, export CSV et PNG.
+### Autres jeux inclus
 
----
-
-## Méthode
-
-- **Indices `diflog`** : différence première du logarithme des largeurs.
-  Comparée à quatre autres indexations (Baillie-Pilcher, spline, ratio) par
-  validation croisée sur le référentiel ; c'est elle qui gagne.
-- **Statistiques** : *t* de Baillie-Pilcher et Gleichläufigkeit, avec un
-  recouvrement minimal exigé.
-- **On compte les concordances** plutôt que de retenir le *t* le plus élevé :
-  un *t* fort isolé se produit très souvent par hasard sur une série courte.
-- **Plusieurs rayons.** Leur accord est le contrôle du comptage : les
-  décalages entre paires doivent se refermer (si A→B vaut 6 et A→C vaut 2,
-  alors B→C doit valoir −4). La série moyenne date bien mieux qu'un rayon
-  isolé — pour la poutre 4, *t* passe de 4,58 à 7,07 et la part du hasard
-  de 38,6 % à 5 %.
-- **Année du dernier cerne : `Y0 + o + L − 1`** (L = nombre de largeurs).
-  Vérifiée contre le champ `TER` des 271 séries du référentiel : exacte pour
-  les 271.
-
-### Traitement des images
-
-Photos RAW, appareil immobile, plusieurs éclairages. La fusion prend
-**l'éclairage de fond dans la moyenne des vues** et le **détail dans la vue
-localement la plus nette**, avec des poids progressifs. Un simple choix de la
-meilleure vue par zone recolle des éclairages incompatibles et produit une
-image en damier. La vue portant la règle sert uniquement à l'échelle : son
-réglet, très contrasté, viendrait se plaquer sur le bois.
+- `referentiel_itrdb/` — chênes européens de l'*International Tree-Ring Data
+  Bank* (**NOAA / NCEI, domaine public**), utiles pour comparer.
+  <https://www.ncei.noaa.gov/products/paleoclimatology/tree-ring>
+- `referentiel_lot/lot46_QU.rwl` — le corpus du Lot réécrit au **format
+  Tucson**, lisible par COFECHA, dplR ou TSAP. Mêmes auteurs, même citation.
 
 ---
 
-## Organisation
+## Installation
+
+### Ce qu'il faut
+
+- **Python 3.10 ou plus** — <https://www.python.org/downloads/>
+  Sous Windows, cochez « Add Python to PATH » à l'installation.
+- Environ **200 Mo** d'espace, plus la place pour vos photos.
+
+### Les bibliothèques
+
+```bash
+pip install numpy scipy matplotlib pillow
+```
+
+Ces quatre-là suffisent pour la datation, et pour l'interface si vos photos
+sont en JPEG. Deux ajouts selon vos besoins :
+
+```bash
+pip install rawpy          # lire les fichiers RAW (.ARW, .CR2, .NEF...)
+pip install scikit-image   # recalage automatique des vues
+```
+
+`tkinter`, qui porte l'interface, est fourni avec Python sous Windows et
+macOS. Sous Linux : `sudo apt install python3-tk`.
+
+### Vérifier que tout fonctionne
+
+```bash
+python analyse/test_dendro.py
+```
+
+Vous devez lire `22 tests passes, 0 echecs`. Ces tests s'appuient sur un
+corpus synthétique versionné : ils tournent même sans le référentiel réel.
+
+L'un d'eux vérifie que la formule convertissant une position de calage en
+année redonne exactement la date déclarée par chacune des 271 chronologies.
+C'est ce qui garantit qu'un résultat n'est pas décalé d'un an.
+
+### Si vous utilisez un autre référentiel
+
+```bash
+# Windows
+set DENDRO_CORPUS=D:\mes-donnees\mon-corpus
+# Linux, macOS
+export DENDRO_CORPUS=/data/mon-corpus
+```
+
+---
+
+## Utilisation
+
+### Photographier la pièce
+
+La qualité de la datation se joue ici, bien plus que dans le code.
+
+1. **Poncer un rayon** de la moelle vers l'écorce, au grain fin. Sans ponçage,
+   les cernes sont illisibles.
+2. **Fixer l'appareil** sur pied, perpendiculaire à la coupe. Il ne doit plus
+   bouger entre les prises.
+3. **Une photo avec une règle** posée le long du rayon, pour l'échelle.
+4. **Trois photos sans la règle**, avec des éclairages rasants de directions
+   différentes. Un éclairage rasant révèle les cernes par leur relief ; en les
+   combinant, on lit partout, y compris là où une lumière seule aveugle.
+5. Ranger ces images dans un dossier.
+
+### Lancer l'interface
+
+```bash
+python analyse/74_gui.py
+```
+
+Elle enchaîne quatre écrans.
+
+**Écran 0 — le jeu d'images.** « Nouveau dossier d'images… », puis vous
+désignez à la main, **vignettes à l'appui**, quelles vues entrent dans la
+fusion et laquelle porte la règle. La vue à la règle doit être **exclue de la
+fusion** : son réglet, très contrasté, viendrait se plaquer sur le bois. Elle
+ne sert qu'à l'échelle. Le développement et le recalage prennent une à deux
+minutes ; les jeux préparés sont mémorisés.
+
+**Écran 1 — le rayon et l'échelle.** Deux clics : le centre de l'arbre, puis
+le bout du rayon. « Calibrer l'échelle » bascule sur la vue à la règle ;
+cliquez deux graduations et saisissez la distance réelle. L'appareil n'ayant
+pas bougé, les coordonnées valent pour toutes les vues.
+
+**Écran 2 — mesurer les cernes.** Le rayon est déroulé en bande horizontale.
+« Auto-détection » place une première proposition, à corriger à la souris :
+glisser pour déplacer, clic pour ajouter, clic droit pour supprimer.
+
+> **Où placer le marqueur ?** Sur la limite de cerne, c'est-à-dire au bord
+> interne — côté moelle — de la bande de gros pores clairs du bois de
+> printemps. Le chêne est à zones poreuses : chaque printemps il forme une
+> rangée de gros vaisseaux, bien visible, qui marque le début de l'année.
+
+Un cerne douteux se marque comme tel (double-clic) : la datation testera
+l'hypothèse d'un cerne en trop. **Mesurez deux ou trois rayons** dans des
+directions différentes — c'est le meilleur investissement possible.
+
+**Écran 3 — dater.** Vous cochez les rayons à combiner ; l'outil affiche leur
+accord deux à deux, le seuil de hasard correspondant, et vérifie que les
+triangles de décalages se referment. Puis viennent les **années candidates**
+(score, concordances, GLK, *t* maximal, avance sur l'hypothèse suivante), la
+**liste nominative des chronologies concordantes** avec leur site et leur
+période, la courbe superposée, et le **test de hasard**. Export CSV et PNG
+dans `livrables/`.
+
+Le **recouvrement minimal** exigé se règle en haut : 45 ans est la valeur de
+travail. Une série courte oblige à descendre, ce qui augmente le risque de
+fausse concordance. Une date qui change quand on bouge ce réglage n'est pas
+une date — l'outil affiche le résultat pour plusieurs réglages.
+
+### En ligne de commande
+
+```python
+import sys; sys.path.insert(0, "analyse")
+from dendro import charger_corpus, dater, matchs
+
+C = charger_corpus()
+d = dater(C, largeurs_mm)                       # largeurs en mm, de la moelle
+print(d["annee"], d["nb"], d["t_max"])
+for m in matchs(C, largeurs_mm, d["annee"]):
+    print(m["t"], m["serie"], m["debut"], m["fin"])
+```
+
+---
+
+## Lire un résultat
+
+Quatre questions, dans cet ordre.
+
+1. **Combien de cernes ?** En dessous de 50, tenez le résultat pour une
+   hypothèse, pas pour une date.
+2. **Quelle avance sur la deuxième hypothèse ?** Si la meilleure année devance
+   à peine la suivante, deux positions se valent et rien n'est tranché.
+3. **Que dit le test de hasard ?** C'est la seule mesure honnête. Au-dessus de
+   20 %, oubliez. En dessous de 5 %, le résultat devient défendable.
+4. **Les rayons se recoupent-ils ?** Si les triangles de décalages ne se
+   referment pas, reprenez le comptage avant tout.
+
+Et souvenez-vous que la date porte sur le **dernier cerne mesuré** : il faut
+encore ajouter les cernes non mesurés, puis l'aubier, pour parler d'abattage.
+
+Formulez le résultat comme il est, pas comme vous l'espériez. « Dernier cerne
+1439, abattage probable vers 1455, deux chances sur trois que ce soit juste »
+est moins satisfaisant qu'une date sèche, et c'est la seule chose vraie.
+
+---
+
+## Organisation du dépôt
 
 | | |
 |---|---|
 | `analyse/dendro.py` | le noyau : corpus, indices, balayage, datation, matchs |
-| `analyse/test_dendro.py` | 22 tests, dont la vérification de la formule d'année |
 | `analyse/74_gui.py` | l'interface de mesure et de datation |
-| `analyse/A3` à `A6` | analyses finales de la poutre 4 |
-| `analyse/corpus_test/` | corpus synthétique pour les tests |
-| `livrables/cernes_*.csv` | **les mesures de cernes** — la donnée irremplaçable |
-| `travail4/*/projets/*.json` | les rayons mesurés dans l'interface |
-| `RESULTAT_*.md` | les rapports, avec leurs réserves |
+| `analyse/test_dendro.py` | les tests |
+| `analyse/corpus_test/` | corpus synthétique, pour tester sans référentiel |
+| `referentiel/` | la base 46DENDRO, ses sources et les distances |
+| `livrables/` | mesures de cernes exportées, figures |
 
-Les scripts numérotés `00` à `95` retracent la progression, y compris les
-impasses (détection automatique de cernes, redressement log-polaire, U-Net).
-Ceux marqués `[PERIME]` en tête ont été remplacés ; ils restent pour la trace
-du raisonnement.
-
-Les photos brutes (plusieurs Go) et les tableaux intermédiaires `.npy` ne
-sont pas versionnés.
-
----
+Les scripts numérotés (`00_` à `B1_`) sont l'historique de l'étude de cas :
+chacun répond à une question précise et reste rejouable.
 
 ## Licence et citation
 
 Le **code** est sous licence MIT, voir [LICENSE](LICENSE).
 
-Les **mesures de cernes** (`livrables/cernes_*.csv` et les projets de
-`travail4/*/projets/`) sont un relevé original : réutilisables avec citation.
-
-Le **référentiel 46DENDRO** n'est pas couvert par la licence MIT. Ce sont des
+Le **référentiel 46DENDRO** n'est pas couvert par la licence MIT : ce sont des
 données publiques dont les auteurs demandent à être cités. Si vous réutilisez
-les datations ou le référentiel :
+ce travail ou la base :
 
-> Datation dendrochronologique de quatre poutres (Dordogne, 24480), 2026.
-> Référentiel : chronologies de chêne du Lot, Christophe Perrault et Olivier
-> Girardclos, CEDRE Besançon / Inventaire général du patrimoine culturel,
-> Région Midi-Pyrénées.
+> Chronologies de chêne du Lot, Christophe Perrault et Olivier Girardclos,
+> CEDRE Besançon / Inventaire général du patrimoine culturel, Région
+> Midi-Pyrénées.
 
-Les séries de l'**ITRDB** (`referentiel_itrdb/`), utilisées seulement en
-comparaison, viennent de la NOAA / NCEI et sont dans le domaine public.
+Les séries de l'**ITRDB** viennent de la NOAA / NCEI, domaine public.
 
-Le détail chantier par chantier est dans
-[referentiel/SOURCES.md](referentiel/SOURCES.md), régénérable par
-`python analyse/B0_sources.py`.
+## Pour aller plus loin
+
+- **Inventaire général du patrimoine, Midi-Pyrénées** —
+  <http://patrimoines.midipyrenees.fr/> : notices et rapports d'analyse des
+  chantiers du référentiel.
+- **ITRDB (NOAA)** —
+  <https://www.ncei.noaa.gov/products/paleoclimatology/tree-ring>
+- **Format TRiDaS** — <https://www.tridas.org/>
