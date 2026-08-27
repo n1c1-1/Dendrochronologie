@@ -1,0 +1,19 @@
+{
+ "px_par_cm": 422.22985608940525,
+ "reduction": 7,
+ "H": 6374,
+ "W": 9566,
+ "source": "C:/Users/nicolas/Documents/sandbox/dendro/sample04",
+ "fusion": [
+  1,
+  2,
+  3
+ ],
+ "echelle": 0,
+ "fichiers": [
+  "DSC03745.ARW",
+  "DSC03746.ARW",
+  "DSC03747.ARW",
+  "DSC03748.ARW"
+ ]
+}

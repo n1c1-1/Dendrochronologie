@@ -348,6 +348,18 @@ La qualité de la datation se joue ici, bien plus que dans le code.
    combinant, on lit partout, y compris là où une lumière seule aveugle.
 5. Ranger ces images dans un dossier.
 
+![Les quatre prises de vue et leur fusion](livrables/prise_de_vue.jpg)
+
+*Les quatre prises de vue, appareil immobile. La vue à la règle (1) ne sert
+qu'à l'échelle et reste hors de la fusion : son réglet se plaquerait sur le
+bois. Les trois éclairages rasants (2, 3, 4) éclairent chacun une partie du
+rayon et en laissent une autre dans l'ombre ; leur fusion (5) donne l'image
+de travail, lisible d'un bout à l'autre.*
+
+> **Ces quatre images sont dans le dépôt**, en résolution réduite, sous
+> [`exemples/sample03/`](exemples/). De quoi refaire tout le parcours sans
+> avoir de bois sous la main.
+
 ### Lancer l'interface
 
 ```bash
@@ -481,6 +493,7 @@ est moins satisfaisant qu'une date sèche, et c'est la seule chose vraie.
 | `analyse/test_dendro.py` | les tests |
 | `analyse/corpus_test/` | corpus synthétique, pour tester sans référentiel |
 | `referentiel/` | la base 46DENDRO, ses sources et les distances |
+| `exemples/` | un jeu de photographies pour essayer l'outil |
 | `livrables/` | mesures de cernes exportées, figures |
 
 Les scripts numérotés (`00_` à `B1_`) sont l'historique de l'étude de cas :

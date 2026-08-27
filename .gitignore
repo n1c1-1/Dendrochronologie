@@ -8,10 +8,12 @@
 
 # Photos, ou qu'elles soient : plusieurs Go, et un seul JPG plein format
 # pese 40 Mo. Elles sont a vous, pas au depot.
-sample*/
+/sample*/
 *.jpg
 *.JPG
 *.jpeg
+# ... sauf le jeu reduit d'exemples/, seul jeu distribuable (9 Mo)
+!exemples/**/*.JPG
 *.tif
 *.tiff
 *.arw
@@ -57,16 +59,16 @@ New folder/
 .idea/
 
 # ---------------------------------------------------------------
-#  Identite de l'auteur et documents qui la portent
+#  Identite de l'auteur
 # ---------------------------------------------------------------
-# Le depot est public. Le papier affiche nom et adresse de l'auteur en
-# en-tete, comme le veut le format d'une publication : il reste donc hors
-# du depot, ainsi que le fichier d'identite que lit B3_papier.py.
-# Le script, lui, est publie et retombe sur un auteur generique.
+# Le papier publie porte le nom de l'auteur, pas son adresse. Un fichier
+# papier_auteur.json local permet d'en ajouter une pour un tirage prive ;
+# il ne part pas dans le depot.
 analyse/papier_auteur.json
-livrables/papier_*.pdf
-# Les figures du papier, elles, sont conservees : elles illustrent l'etude
-# de cas et ne sont PAS regenerables depuis le depot, les photographies
-# d'origine (.npy) n'y figurant pas. 0,6 Mo au total.
+# Le papier et ses figures sont conserves : ils illustrent l'etude de cas
+# et ne sont PAS regenerables depuis le depot, les photographies d'origine
+# (.npy) n'y figurant pas.
+!livrables/papier_*.pdf
 !livrables/papier_fig*.png
 !livrables/papier_fig*.jpg
+!livrables/prise_de_vue.jpg

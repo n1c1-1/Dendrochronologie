@@ -5,8 +5,7 @@
     python analyse/B3_papier.py
 -> livrables/papier_dendrochronologie_perigord.pdf
 
-Le PDF porte l'adresse de l'auteur : lui et papier_auteur.json sont
-exclus du depot.
+Le PDF publie porte le nom de l'auteur, pas son adresse.
 """
 import os, sys
 from reportlab.lib import colors
@@ -22,18 +21,17 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(RACINE, "livrables")
 PDF = os.path.join(OUT, "papier_dendrochronologie_perigord.pdf")
 
-# L'identite de l'auteur vit dans un fichier a part, exclu du depot : le
-# script est public, l'adresse ne l'est pas. Copiez papier_auteur.exemple.json
-# en papier_auteur.json et renseignez-le.
+AUTEUR = "Nicolas Favarcq"
+# Pas d'adresse dans la version publiee. Pour en mettre une — un tirage a
+# envoyer, une soumission — creez papier_auteur.json a cote de ce script :
+#   {"auteur": "...", "courriel": "..."}
+COURRIEL = ""
 _ID = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                    "papier_auteur.json")
 if os.path.exists(_ID):
     import json as _json
     _c = _json.load(open(_ID, encoding="utf-8"))
-    AUTEUR, COURRIEL = _c["auteur"], _c["courriel"]
-else:
-    AUTEUR, COURRIEL = "Prénom Nom", "prenom.nom@exemple.fr"
-    print(f"! {os.path.basename(_ID)} absent : auteur générique")
+    AUTEUR = _c.get("auteur", AUTEUR); COURRIEL = _c.get("courriel", "")
 TITRE = ("Datation dendrochronologique de deux poutres de chêne "
          "d'une bâtisse du Périgord")
 SOUSTITRE = ("Apport du moyennage de plusieurs rayons et mesure "
@@ -159,7 +157,9 @@ doc.addPageTemplates([
 # ------------------------------------------------------------------ contenu
 E = []
 E += [P(TITRE, "titre"), P(SOUSTITRE, "soustitre"),
-      P(AUTEUR, "auteur"), P(COURRIEL, "courriel")]
+      P(AUTEUR, "auteur")]
+if COURRIEL: E += [P(COURRIEL, "courriel")]
+else: E += [Spacer(1, 8)]
 
 E += [P("Résumé", "resume_t"), P(
     "Quatre poutres de chêne d'une bâtisse du Périgord (Dordogne, 24480) ont "
