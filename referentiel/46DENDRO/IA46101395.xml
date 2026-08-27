@@ -1,0 +1,1871 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<tridas:tridas xmlns:tridas="http://www.tridas.org/1.2.2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gml="http://www.opengis.net/gml">
+<tridas:project >
+<tridas:title>SALVIAC (F-LOT) GRANGE CRUCK (ROQUEBRUNE)</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">LCE_exportDCCD_SALVIAC (F-LOT) GRANGE CRUCK (ROQUEBRUNE)</tridas:identifier>
+<tridas:createdTimestamp>2012-05-27T08:00:00Z</tridas:createdTimestamp>
+<tridas:lastModifiedTimestamp>2012-05-27T08:00:00Z</tridas:lastModifiedTimestamp>
+<tridas:comments>Merci de citer les auteurs. Données publiques, rapport d'analyse, justification de la construction et de la datation des chronologies, sur http://patrimoines.midipyrenees.fr/fileadmin/DOC_LIE/IVR73/IA46ANEX/IA46101395_01.pdf</tridas:comments>
+<tridas:type>DATING</tridas:type>
+<tridas:description>Grange-étable de ferme, charpente de type cruck à arbalétriers courbes, Roquebrune à Salviac (Lot), région Midi-Pyrénées, notice descriptive : http://patrimoines.midipyrenees.fr/fr/rechercher/recherche-base-de-donnees/index.html?notice=IA46101395</tridas:description>
+<tridas:file xlink:href="SALVIAC (F-LOT) GRANGE CRUCK (ROQUEBRUNE).txt" />
+<tridas:laboratory>
+<tridas:name>F - CEDRE - BESANCON</tridas:name>
+<tridas:address/>
+</tridas:laboratory>
+<tridas:category>BUILT HERITAGE</tridas:category>
+<tridas:investigator>PERRAULT (CHRISTOPHE)</tridas:investigator>
+<tridas:period>2010</tridas:period>
+<tridas:commissioner>http://patrimoines.midipyrenees.fr/</tridas:commissioner>
+
+
+<tridas:object>
+<tridas:title>SALVIAC (F-LOT) GRANGE CRUCK (ROQUEBRUNE)</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Obj:exportDCCD_SALVIAC (F-LOT) GRANGE CRUCK (ROQUEBRUNE)</tridas:identifier>
+<tridas:type>BARN</tridas:type>
+<tridas:location>
+<tridas:locationGeometry>
+<gml:Point srsName="WGS84">
+<gml:pos>1.25539847685783 44.6815790218528</gml:pos>
+</gml:Point>
+</tridas:locationGeometry>
+<tridas:locationType>location of use (static)</tridas:locationType>
+<tridas:locationPrecision>0.02</tridas:locationPrecision>
+<tridas:address>
+<tridas:addressLine1>GRANGE CRUCK ROQUEBRUNE</tridas:addressLine1>
+<tridas:cityOrTown>SALVIAC</tridas:cityOrTown>
+<tridas:country>FRANCE</tridas:country>
+</tridas:address>
+</tridas:location>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMM</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMM</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMM</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.8</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>85</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1612</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1696</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="162"/>
+<tridas:value value="166"/>
+<tridas:value value="202"/>
+<tridas:value value="146"/>
+<tridas:value value="164"/>
+<tridas:value value="261"/>
+<tridas:value value="179"/>
+<tridas:value value="137"/>
+<tridas:value value="168"/>
+<tridas:value value="127"/>
+<tridas:value value="99"/>
+<tridas:value value="97"/>
+<tridas:value value="72"/>
+<tridas:value value="83"/>
+<tridas:value value="69"/>
+<tridas:value value="97"/>
+<tridas:value value="42"/>
+<tridas:value value="57"/>
+<tridas:value value="53"/>
+<tridas:value value="81"/>
+<tridas:value value="105"/>
+<tridas:value value="124"/>
+<tridas:value value="112"/>
+<tridas:value value="137"/>
+<tridas:value value="124"/>
+<tridas:value value="115"/>
+<tridas:value value="116"/>
+<tridas:value value="101"/>
+<tridas:value value="125"/>
+<tridas:value value="89"/>
+<tridas:value value="107"/>
+<tridas:value value="90"/>
+<tridas:value value="57"/>
+<tridas:value value="42"/>
+<tridas:value value="44"/>
+<tridas:value value="50"/>
+<tridas:value value="49"/>
+<tridas:value value="54"/>
+<tridas:value value="65"/>
+<tridas:value value="83"/>
+<tridas:value value="108"/>
+<tridas:value value="87"/>
+<tridas:value value="58"/>
+<tridas:value value="72"/>
+<tridas:value value="72"/>
+<tridas:value value="70"/>
+<tridas:value value="100"/>
+<tridas:value value="124"/>
+<tridas:value value="86"/>
+<tridas:value value="87"/>
+<tridas:value value="81"/>
+<tridas:value value="95"/>
+<tridas:value value="83"/>
+<tridas:value value="71"/>
+<tridas:value value="72"/>
+<tridas:value value="64"/>
+<tridas:value value="47"/>
+<tridas:value value="43"/>
+<tridas:value value="56"/>
+<tridas:value value="61"/>
+<tridas:value value="51"/>
+<tridas:value value="76"/>
+<tridas:value value="67"/>
+<tridas:value value="85"/>
+<tridas:value value="77"/>
+<tridas:value value="104"/>
+<tridas:value value="106"/>
+<tridas:value value="74"/>
+<tridas:value value="86"/>
+<tridas:value value="56"/>
+<tridas:value value="59"/>
+<tridas:value value="66"/>
+<tridas:value value="63"/>
+<tridas:value value="64"/>
+<tridas:value value="70"/>
+<tridas:value value="75"/>
+<tridas:value value="88"/>
+<tridas:value value="73"/>
+<tridas:value value="84"/>
+<tridas:value value="32"/>
+<tridas:value value="58"/>
+<tridas:value value="54"/>
+<tridas:value value="66"/>
+<tridas:value value="57"/>
+<tridas:value value="61"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.17</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMN</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.17</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMN</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.17</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMN</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.17</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>45</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1614</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1658</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="125"/>
+<tridas:value value="141"/>
+<tridas:value value="193"/>
+<tridas:value value="245"/>
+<tridas:value value="258"/>
+<tridas:value value="298"/>
+<tridas:value value="269"/>
+<tridas:value value="281"/>
+<tridas:value value="250"/>
+<tridas:value value="226"/>
+<tridas:value value="173"/>
+<tridas:value value="231"/>
+<tridas:value value="201"/>
+<tridas:value value="129"/>
+<tridas:value value="81"/>
+<tridas:value value="85"/>
+<tridas:value value="63"/>
+<tridas:value value="109"/>
+<tridas:value value="129"/>
+<tridas:value value="193"/>
+<tridas:value value="197"/>
+<tridas:value value="156"/>
+<tridas:value value="136"/>
+<tridas:value value="153"/>
+<tridas:value value="145"/>
+<tridas:value value="104"/>
+<tridas:value value="188"/>
+<tridas:value value="117"/>
+<tridas:value value="137"/>
+<tridas:value value="103"/>
+<tridas:value value="98"/>
+<tridas:value value="81"/>
+<tridas:value value="86"/>
+<tridas:value value="83"/>
+<tridas:value value="83"/>
+<tridas:value value="107"/>
+<tridas:value value="92"/>
+<tridas:value value="75"/>
+<tridas:value value="96"/>
+<tridas:value value="81"/>
+<tridas:value value="84"/>
+<tridas:value value="96"/>
+<tridas:value value="86"/>
+<tridas:value value="84"/>
+<tridas:value value="95"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.16</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMO</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.16</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMO</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.16</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMO</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.16</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>97</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1610</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1706</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="142"/>
+<tridas:value value="154"/>
+<tridas:value value="175"/>
+<tridas:value value="292"/>
+<tridas:value value="341"/>
+<tridas:value value="308"/>
+<tridas:value value="312"/>
+<tridas:value value="275"/>
+<tridas:value value="310"/>
+<tridas:value value="322"/>
+<tridas:value value="253"/>
+<tridas:value value="286"/>
+<tridas:value value="242"/>
+<tridas:value value="258"/>
+<tridas:value value="173"/>
+<tridas:value value="175"/>
+<tridas:value value="133"/>
+<tridas:value value="127"/>
+<tridas:value value="82"/>
+<tridas:value value="127"/>
+<tridas:value value="123"/>
+<tridas:value value="131"/>
+<tridas:value value="116"/>
+<tridas:value value="158"/>
+<tridas:value value="145"/>
+<tridas:value value="111"/>
+<tridas:value value="88"/>
+<tridas:value value="85"/>
+<tridas:value value="94"/>
+<tridas:value value="62"/>
+<tridas:value value="108"/>
+<tridas:value value="73"/>
+<tridas:value value="86"/>
+<tridas:value value="59"/>
+<tridas:value value="54"/>
+<tridas:value value="53"/>
+<tridas:value value="69"/>
+<tridas:value value="83"/>
+<tridas:value value="57"/>
+<tridas:value value="71"/>
+<tridas:value value="64"/>
+<tridas:value value="76"/>
+<tridas:value value="102"/>
+<tridas:value value="81"/>
+<tridas:value value="88"/>
+<tridas:value value="107"/>
+<tridas:value value="85"/>
+<tridas:value value="125"/>
+<tridas:value value="135"/>
+<tridas:value value="117"/>
+<tridas:value value="124"/>
+<tridas:value value="129"/>
+<tridas:value value="89"/>
+<tridas:value value="100"/>
+<tridas:value value="96"/>
+<tridas:value value="120"/>
+<tridas:value value="162"/>
+<tridas:value value="160"/>
+<tridas:value value="141"/>
+<tridas:value value="120"/>
+<tridas:value value="122"/>
+<tridas:value value="155"/>
+<tridas:value value="216"/>
+<tridas:value value="203"/>
+<tridas:value value="137"/>
+<tridas:value value="96"/>
+<tridas:value value="88"/>
+<tridas:value value="106"/>
+<tridas:value value="90"/>
+<tridas:value value="72"/>
+<tridas:value value="62"/>
+<tridas:value value="51"/>
+<tridas:value value="72"/>
+<tridas:value value="87"/>
+<tridas:value value="104"/>
+<tridas:value value="106"/>
+<tridas:value value="73"/>
+<tridas:value value="86"/>
+<tridas:value value="91"/>
+<tridas:value value="94"/>
+<tridas:value value="267"/>
+<tridas:value value="178"/>
+<tridas:value value="183"/>
+<tridas:value value="89"/>
+<tridas:value value="370"/>
+<tridas:value value="332"/>
+<tridas:value value="276"/>
+<tridas:value value="295"/>
+<tridas:value value="179"/>
+<tridas:value value="195"/>
+<tridas:value value="201"/>
+<tridas:value value="146"/>
+<tridas:value value="110"/>
+<tridas:value value="108"/>
+<tridas:value value="109"/>
+<tridas:value value="175"/>
+<tridas:value value="175"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.10</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMP</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.10</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMP</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.10</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMP</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.10</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>150</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>121</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1589</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1738</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="176"/>
+<tridas:value value="177"/>
+<tridas:value value="167"/>
+<tridas:value value="246"/>
+<tridas:value value="161"/>
+<tridas:value value="117"/>
+<tridas:value value="98"/>
+<tridas:value value="164"/>
+<tridas:value value="137"/>
+<tridas:value value="146"/>
+<tridas:value value="179"/>
+<tridas:value value="85"/>
+<tridas:value value="74"/>
+<tridas:value value="67"/>
+<tridas:value value="53"/>
+<tridas:value value="75"/>
+<tridas:value value="61"/>
+<tridas:value value="75"/>
+<tridas:value value="114"/>
+<tridas:value value="121"/>
+<tridas:value value="99"/>
+<tridas:value value="163"/>
+<tridas:value value="146"/>
+<tridas:value value="131"/>
+<tridas:value value="194"/>
+<tridas:value value="136"/>
+<tridas:value value="152"/>
+<tridas:value value="174"/>
+<tridas:value value="126"/>
+<tridas:value value="123"/>
+<tridas:value value="162"/>
+<tridas:value value="118"/>
+<tridas:value value="144"/>
+<tridas:value value="115"/>
+<tridas:value value="135"/>
+<tridas:value value="106"/>
+<tridas:value value="110"/>
+<tridas:value value="68"/>
+<tridas:value value="58"/>
+<tridas:value value="53"/>
+<tridas:value value="50"/>
+<tridas:value value="37"/>
+<tridas:value value="54"/>
+<tridas:value value="93"/>
+<tridas:value value="137"/>
+<tridas:value value="124"/>
+<tridas:value value="124"/>
+<tridas:value value="116"/>
+<tridas:value value="103"/>
+<tridas:value value="108"/>
+<tridas:value value="79"/>
+<tridas:value value="116"/>
+<tridas:value value="106"/>
+<tridas:value value="129"/>
+<tridas:value value="98"/>
+<tridas:value value="120"/>
+<tridas:value value="115"/>
+<tridas:value value="113"/>
+<tridas:value value="126"/>
+<tridas:value value="119"/>
+<tridas:value value="161"/>
+<tridas:value value="143"/>
+<tridas:value value="132"/>
+<tridas:value value="195"/>
+<tridas:value value="149"/>
+<tridas:value value="177"/>
+<tridas:value value="178"/>
+<tridas:value value="147"/>
+<tridas:value value="153"/>
+<tridas:value value="180"/>
+<tridas:value value="180"/>
+<tridas:value value="181"/>
+<tridas:value value="198"/>
+<tridas:value value="160"/>
+<tridas:value value="175"/>
+<tridas:value value="139"/>
+<tridas:value value="122"/>
+<tridas:value value="164"/>
+<tridas:value value="172"/>
+<tridas:value value="105"/>
+<tridas:value value="102"/>
+<tridas:value value="109"/>
+<tridas:value value="127"/>
+<tridas:value value="128"/>
+<tridas:value value="120"/>
+<tridas:value value="116"/>
+<tridas:value value="123"/>
+<tridas:value value="121"/>
+<tridas:value value="174"/>
+<tridas:value value="184"/>
+<tridas:value value="168"/>
+<tridas:value value="138"/>
+<tridas:value value="120"/>
+<tridas:value value="110"/>
+<tridas:value value="126"/>
+<tridas:value value="106"/>
+<tridas:value value="108"/>
+<tridas:value value="79"/>
+<tridas:value value="90"/>
+<tridas:value value="100"/>
+<tridas:value value="122"/>
+<tridas:value value="159"/>
+<tridas:value value="125"/>
+<tridas:value value="144"/>
+<tridas:value value="124"/>
+<tridas:value value="112"/>
+<tridas:value value="118"/>
+<tridas:value value="119"/>
+<tridas:value value="145"/>
+<tridas:value value="139"/>
+<tridas:value value="125"/>
+<tridas:value value="143"/>
+<tridas:value value="112"/>
+<tridas:value value="113"/>
+<tridas:value value="136"/>
+<tridas:value value="148"/>
+<tridas:value value="111"/>
+<tridas:value value="98"/>
+<tridas:value value="90"/>
+<tridas:value value="116"/>
+<tridas:value value="162"/>
+<tridas:value value="105"/>
+<tridas:value value="93"/>
+<tridas:value value="91"/>
+<tridas:value value="112"/>
+<tridas:value value="96"/>
+<tridas:value value="86"/>
+<tridas:value value="77"/>
+<tridas:value value="94"/>
+<tridas:value value="96"/>
+<tridas:value value="68"/>
+<tridas:value value="62"/>
+<tridas:value value="49"/>
+<tridas:value value="53"/>
+<tridas:value value="65"/>
+<tridas:value value="52"/>
+<tridas:value value="67"/>
+<tridas:value value="84"/>
+<tridas:value value="105"/>
+<tridas:value value="103"/>
+<tridas:value value="62"/>
+<tridas:value value="66"/>
+<tridas:value value="48"/>
+<tridas:value value="73"/>
+<tridas:value value="76"/>
+<tridas:value value="84"/>
+<tridas:value value="71"/>
+<tridas:value value="92"/>
+<tridas:value value="71"/>
+<tridas:value value="68"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.9</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMQ</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.9</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMQ</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.9</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMQ</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.9</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>142</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>118</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1597</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1738</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="313"/>
+<tridas:value value="221"/>
+<tridas:value value="277"/>
+<tridas:value value="158"/>
+<tridas:value value="169"/>
+<tridas:value value="107"/>
+<tridas:value value="57"/>
+<tridas:value value="51"/>
+<tridas:value value="79"/>
+<tridas:value value="150"/>
+<tridas:value value="208"/>
+<tridas:value value="118"/>
+<tridas:value value="191"/>
+<tridas:value value="182"/>
+<tridas:value value="174"/>
+<tridas:value value="94"/>
+<tridas:value value="167"/>
+<tridas:value value="102"/>
+<tridas:value value="92"/>
+<tridas:value value="81"/>
+<tridas:value value="111"/>
+<tridas:value value="137"/>
+<tridas:value value="126"/>
+<tridas:value value="110"/>
+<tridas:value value="123"/>
+<tridas:value value="96"/>
+<tridas:value value="89"/>
+<tridas:value value="55"/>
+<tridas:value value="72"/>
+<tridas:value value="53"/>
+<tridas:value value="56"/>
+<tridas:value value="27"/>
+<tridas:value value="37"/>
+<tridas:value value="45"/>
+<tridas:value value="59"/>
+<tridas:value value="108"/>
+<tridas:value value="115"/>
+<tridas:value value="93"/>
+<tridas:value value="89"/>
+<tridas:value value="59"/>
+<tridas:value value="63"/>
+<tridas:value value="66"/>
+<tridas:value value="62"/>
+<tridas:value value="98"/>
+<tridas:value value="75"/>
+<tridas:value value="62"/>
+<tridas:value value="75"/>
+<tridas:value value="59"/>
+<tridas:value value="53"/>
+<tridas:value value="50"/>
+<tridas:value value="69"/>
+<tridas:value value="62"/>
+<tridas:value value="66"/>
+<tridas:value value="51"/>
+<tridas:value value="62"/>
+<tridas:value value="82"/>
+<tridas:value value="67"/>
+<tridas:value value="64"/>
+<tridas:value value="85"/>
+<tridas:value value="76"/>
+<tridas:value value="95"/>
+<tridas:value value="106"/>
+<tridas:value value="115"/>
+<tridas:value value="98"/>
+<tridas:value value="76"/>
+<tridas:value value="80"/>
+<tridas:value value="89"/>
+<tridas:value value="77"/>
+<tridas:value value="73"/>
+<tridas:value value="79"/>
+<tridas:value value="107"/>
+<tridas:value value="125"/>
+<tridas:value value="86"/>
+<tridas:value value="59"/>
+<tridas:value value="66"/>
+<tridas:value value="53"/>
+<tridas:value value="77"/>
+<tridas:value value="74"/>
+<tridas:value value="94"/>
+<tridas:value value="68"/>
+<tridas:value value="66"/>
+<tridas:value value="67"/>
+<tridas:value value="52"/>
+<tridas:value value="47"/>
+<tridas:value value="42"/>
+<tridas:value value="63"/>
+<tridas:value value="64"/>
+<tridas:value value="68"/>
+<tridas:value value="67"/>
+<tridas:value value="52"/>
+<tridas:value value="67"/>
+<tridas:value value="65"/>
+<tridas:value value="76"/>
+<tridas:value value="89"/>
+<tridas:value value="71"/>
+<tridas:value value="57"/>
+<tridas:value value="75"/>
+<tridas:value value="57"/>
+<tridas:value value="42"/>
+<tridas:value value="46"/>
+<tridas:value value="52"/>
+<tridas:value value="59"/>
+<tridas:value value="46"/>
+<tridas:value value="60"/>
+<tridas:value value="49"/>
+<tridas:value value="47"/>
+<tridas:value value="49"/>
+<tridas:value value="54"/>
+<tridas:value value="45"/>
+<tridas:value value="51"/>
+<tridas:value value="57"/>
+<tridas:value value="73"/>
+<tridas:value value="60"/>
+<tridas:value value="68"/>
+<tridas:value value="53"/>
+<tridas:value value="54"/>
+<tridas:value value="66"/>
+<tridas:value value="61"/>
+<tridas:value value="61"/>
+<tridas:value value="46"/>
+<tridas:value value="43"/>
+<tridas:value value="52"/>
+<tridas:value value="47"/>
+<tridas:value value="54"/>
+<tridas:value value="63"/>
+<tridas:value value="45"/>
+<tridas:value value="41"/>
+<tridas:value value="43"/>
+<tridas:value value="61"/>
+<tridas:value value="45"/>
+<tridas:value value="50"/>
+<tridas:value value="73"/>
+<tridas:value value="46"/>
+<tridas:value value="38"/>
+<tridas:value value="32"/>
+<tridas:value value="58"/>
+<tridas:value value="68"/>
+<tridas:value value="61"/>
+<tridas:value value="69"/>
+<tridas:value value="68"/>
+<tridas:value value="65"/>
+<tridas:value value="83"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.7</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMR</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.7</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMR</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.7</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMR</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.7</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>127</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>120</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1595</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1721</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="105"/>
+<tridas:value value="129"/>
+<tridas:value value="108"/>
+<tridas:value value="78"/>
+<tridas:value value="61"/>
+<tridas:value value="47"/>
+<tridas:value value="49"/>
+<tridas:value value="28"/>
+<tridas:value value="24"/>
+<tridas:value value="27"/>
+<tridas:value value="59"/>
+<tridas:value value="129"/>
+<tridas:value value="208"/>
+<tridas:value value="124"/>
+<tridas:value value="109"/>
+<tridas:value value="198"/>
+<tridas:value value="90"/>
+<tridas:value value="85"/>
+<tridas:value value="127"/>
+<tridas:value value="93"/>
+<tridas:value value="120"/>
+<tridas:value value="125"/>
+<tridas:value value="89"/>
+<tridas:value value="137"/>
+<tridas:value value="138"/>
+<tridas:value value="123"/>
+<tridas:value value="161"/>
+<tridas:value value="120"/>
+<tridas:value value="116"/>
+<tridas:value value="81"/>
+<tridas:value value="113"/>
+<tridas:value value="84"/>
+<tridas:value value="70"/>
+<tridas:value value="45"/>
+<tridas:value value="49"/>
+<tridas:value value="64"/>
+<tridas:value value="52"/>
+<tridas:value value="67"/>
+<tridas:value value="89"/>
+<tridas:value value="88"/>
+<tridas:value value="90"/>
+<tridas:value value="87"/>
+<tridas:value value="79"/>
+<tridas:value value="89"/>
+<tridas:value value="49"/>
+<tridas:value value="79"/>
+<tridas:value value="77"/>
+<tridas:value value="91"/>
+<tridas:value value="70"/>
+<tridas:value value="68"/>
+<tridas:value value="68"/>
+<tridas:value value="74"/>
+<tridas:value value="67"/>
+<tridas:value value="54"/>
+<tridas:value value="70"/>
+<tridas:value value="75"/>
+<tridas:value value="81"/>
+<tridas:value value="84"/>
+<tridas:value value="71"/>
+<tridas:value value="84"/>
+<tridas:value value="82"/>
+<tridas:value value="89"/>
+<tridas:value value="92"/>
+<tridas:value value="84"/>
+<tridas:value value="60"/>
+<tridas:value value="60"/>
+<tridas:value value="78"/>
+<tridas:value value="69"/>
+<tridas:value value="79"/>
+<tridas:value value="50"/>
+<tridas:value value="70"/>
+<tridas:value value="80"/>
+<tridas:value value="79"/>
+<tridas:value value="92"/>
+<tridas:value value="68"/>
+<tridas:value value="77"/>
+<tridas:value value="94"/>
+<tridas:value value="85"/>
+<tridas:value value="137"/>
+<tridas:value value="107"/>
+<tridas:value value="140"/>
+<tridas:value value="90"/>
+<tridas:value value="134"/>
+<tridas:value value="112"/>
+<tridas:value value="106"/>
+<tridas:value value="139"/>
+<tridas:value value="76"/>
+<tridas:value value="88"/>
+<tridas:value value="102"/>
+<tridas:value value="89"/>
+<tridas:value value="93"/>
+<tridas:value value="95"/>
+<tridas:value value="129"/>
+<tridas:value value="99"/>
+<tridas:value value="68"/>
+<tridas:value value="90"/>
+<tridas:value value="71"/>
+<tridas:value value="59"/>
+<tridas:value value="44"/>
+<tridas:value value="58"/>
+<tridas:value value="60"/>
+<tridas:value value="57"/>
+<tridas:value value="74"/>
+<tridas:value value="92"/>
+<tridas:value value="76"/>
+<tridas:value value="89"/>
+<tridas:value value="71"/>
+<tridas:value value="63"/>
+<tridas:value value="83"/>
+<tridas:value value="94"/>
+<tridas:value value="86"/>
+<tridas:value value="88"/>
+<tridas:value value="93"/>
+<tridas:value value="90"/>
+<tridas:value value="70"/>
+<tridas:value value="70"/>
+<tridas:value value="77"/>
+<tridas:value value="63"/>
+<tridas:value value="101"/>
+<tridas:value value="110"/>
+<tridas:value value="65"/>
+<tridas:value value="44"/>
+<tridas:value value="53"/>
+<tridas:value value="64"/>
+<tridas:value value="49"/>
+<tridas:value value="74"/>
+<tridas:value value="91"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.2B</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMS</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.2B</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMS</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.2B</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMS</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.2B</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>144</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>120</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1595</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1738</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="113"/>
+<tridas:value value="133"/>
+<tridas:value value="224"/>
+<tridas:value value="185"/>
+<tridas:value value="149"/>
+<tridas:value value="112"/>
+<tridas:value value="164"/>
+<tridas:value value="165"/>
+<tridas:value value="105"/>
+<tridas:value value="112"/>
+<tridas:value value="142"/>
+<tridas:value value="165"/>
+<tridas:value value="179"/>
+<tridas:value value="142"/>
+<tridas:value value="106"/>
+<tridas:value value="169"/>
+<tridas:value value="110"/>
+<tridas:value value="120"/>
+<tridas:value value="180"/>
+<tridas:value value="99"/>
+<tridas:value value="106"/>
+<tridas:value value="121"/>
+<tridas:value value="127"/>
+<tridas:value value="190"/>
+<tridas:value value="186"/>
+<tridas:value value="155"/>
+<tridas:value value="176"/>
+<tridas:value value="135"/>
+<tridas:value value="145"/>
+<tridas:value value="120"/>
+<tridas:value value="125"/>
+<tridas:value value="105"/>
+<tridas:value value="77"/>
+<tridas:value value="64"/>
+<tridas:value value="69"/>
+<tridas:value value="70"/>
+<tridas:value value="88"/>
+<tridas:value value="84"/>
+<tridas:value value="110"/>
+<tridas:value value="102"/>
+<tridas:value value="95"/>
+<tridas:value value="93"/>
+<tridas:value value="110"/>
+<tridas:value value="128"/>
+<tridas:value value="72"/>
+<tridas:value value="162"/>
+<tridas:value value="127"/>
+<tridas:value value="165"/>
+<tridas:value value="97"/>
+<tridas:value value="114"/>
+<tridas:value value="76"/>
+<tridas:value value="87"/>
+<tridas:value value="83"/>
+<tridas:value value="76"/>
+<tridas:value value="107"/>
+<tridas:value value="126"/>
+<tridas:value value="107"/>
+<tridas:value value="139"/>
+<tridas:value value="101"/>
+<tridas:value value="104"/>
+<tridas:value value="105"/>
+<tridas:value value="90"/>
+<tridas:value value="109"/>
+<tridas:value value="90"/>
+<tridas:value value="109"/>
+<tridas:value value="114"/>
+<tridas:value value="128"/>
+<tridas:value value="102"/>
+<tridas:value value="124"/>
+<tridas:value value="91"/>
+<tridas:value value="93"/>
+<tridas:value value="107"/>
+<tridas:value value="106"/>
+<tridas:value value="158"/>
+<tridas:value value="88"/>
+<tridas:value value="99"/>
+<tridas:value value="81"/>
+<tridas:value value="81"/>
+<tridas:value value="108"/>
+<tridas:value value="114"/>
+<tridas:value value="168"/>
+<tridas:value value="100"/>
+<tridas:value value="182"/>
+<tridas:value value="142"/>
+<tridas:value value="133"/>
+<tridas:value value="154"/>
+<tridas:value value="70"/>
+<tridas:value value="95"/>
+<tridas:value value="76"/>
+<tridas:value value="101"/>
+<tridas:value value="78"/>
+<tridas:value value="87"/>
+<tridas:value value="90"/>
+<tridas:value value="96"/>
+<tridas:value value="95"/>
+<tridas:value value="111"/>
+<tridas:value value="78"/>
+<tridas:value value="93"/>
+<tridas:value value="89"/>
+<tridas:value value="69"/>
+<tridas:value value="74"/>
+<tridas:value value="72"/>
+<tridas:value value="63"/>
+<tridas:value value="72"/>
+<tridas:value value="57"/>
+<tridas:value value="89"/>
+<tridas:value value="76"/>
+<tridas:value value="59"/>
+<tridas:value value="110"/>
+<tridas:value value="107"/>
+<tridas:value value="78"/>
+<tridas:value value="59"/>
+<tridas:value value="74"/>
+<tridas:value value="77"/>
+<tridas:value value="79"/>
+<tridas:value value="82"/>
+<tridas:value value="73"/>
+<tridas:value value="86"/>
+<tridas:value value="115"/>
+<tridas:value value="97"/>
+<tridas:value value="98"/>
+<tridas:value value="62"/>
+<tridas:value value="90"/>
+<tridas:value value="61"/>
+<tridas:value value="64"/>
+<tridas:value value="66"/>
+<tridas:value value="86"/>
+<tridas:value value="66"/>
+<tridas:value value="46"/>
+<tridas:value value="63"/>
+<tridas:value value="82"/>
+<tridas:value value="70"/>
+<tridas:value value="52"/>
+<tridas:value value="84"/>
+<tridas:value value="77"/>
+<tridas:value value="87"/>
+<tridas:value value="57"/>
+<tridas:value value="97"/>
+<tridas:value value="53"/>
+<tridas:value value="88"/>
+<tridas:value value="69"/>
+<tridas:value value="59"/>
+<tridas:value value="56"/>
+<tridas:value value="97"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMT</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMT</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMT</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.3</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>82</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1608</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1689</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="263"/>
+<tridas:value value="165"/>
+<tridas:value value="228"/>
+<tridas:value value="140"/>
+<tridas:value value="87"/>
+<tridas:value value="116"/>
+<tridas:value value="107"/>
+<tridas:value value="89"/>
+<tridas:value value="115"/>
+<tridas:value value="148"/>
+<tridas:value value="140"/>
+<tridas:value value="162"/>
+<tridas:value value="115"/>
+<tridas:value value="155"/>
+<tridas:value value="172"/>
+<tridas:value value="175"/>
+<tridas:value value="182"/>
+<tridas:value value="216"/>
+<tridas:value value="215"/>
+<tridas:value value="165"/>
+<tridas:value value="128"/>
+<tridas:value value="200"/>
+<tridas:value value="154"/>
+<tridas:value value="163"/>
+<tridas:value value="172"/>
+<tridas:value value="185"/>
+<tridas:value value="204"/>
+<tridas:value value="218"/>
+<tridas:value value="144"/>
+<tridas:value value="147"/>
+<tridas:value value="139"/>
+<tridas:value value="99"/>
+<tridas:value value="167"/>
+<tridas:value value="121"/>
+<tridas:value value="134"/>
+<tridas:value value="73"/>
+<tridas:value value="68"/>
+<tridas:value value="55"/>
+<tridas:value value="72"/>
+<tridas:value value="84"/>
+<tridas:value value="94"/>
+<tridas:value value="107"/>
+<tridas:value value="111"/>
+<tridas:value value="122"/>
+<tridas:value value="140"/>
+<tridas:value value="123"/>
+<tridas:value value="133"/>
+<tridas:value value="163"/>
+<tridas:value value="152"/>
+<tridas:value value="172"/>
+<tridas:value value="137"/>
+<tridas:value value="123"/>
+<tridas:value value="112"/>
+<tridas:value value="131"/>
+<tridas:value value="107"/>
+<tridas:value value="98"/>
+<tridas:value value="103"/>
+<tridas:value value="101"/>
+<tridas:value value="110"/>
+<tridas:value value="98"/>
+<tridas:value value="88"/>
+<tridas:value value="83"/>
+<tridas:value value="91"/>
+<tridas:value value="99"/>
+<tridas:value value="105"/>
+<tridas:value value="115"/>
+<tridas:value value="90"/>
+<tridas:value value="113"/>
+<tridas:value value="64"/>
+<tridas:value value="68"/>
+<tridas:value value="62"/>
+<tridas:value value="76"/>
+<tridas:value value="81"/>
+<tridas:value value="81"/>
+<tridas:value value="97"/>
+<tridas:value value="61"/>
+<tridas:value value="72"/>
+<tridas:value value="61"/>
+<tridas:value value="59"/>
+<tridas:value value="75"/>
+<tridas:value value="59"/>
+<tridas:value value="80"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMU</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMU</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMU</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.5</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>113</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>90</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1624</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1736</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="113"/>
+<tridas:value value="112"/>
+<tridas:value value="77"/>
+<tridas:value value="61"/>
+<tridas:value value="47"/>
+<tridas:value value="27"/>
+<tridas:value value="40"/>
+<tridas:value value="39"/>
+<tridas:value value="52"/>
+<tridas:value value="103"/>
+<tridas:value value="117"/>
+<tridas:value value="126"/>
+<tridas:value value="110"/>
+<tridas:value value="126"/>
+<tridas:value value="152"/>
+<tridas:value value="157"/>
+<tridas:value value="197"/>
+<tridas:value value="140"/>
+<tridas:value value="184"/>
+<tridas:value value="91"/>
+<tridas:value value="118"/>
+<tridas:value value="91"/>
+<tridas:value value="79"/>
+<tridas:value value="100"/>
+<tridas:value value="75"/>
+<tridas:value value="88"/>
+<tridas:value value="68"/>
+<tridas:value value="84"/>
+<tridas:value value="112"/>
+<tridas:value value="123"/>
+<tridas:value value="135"/>
+<tridas:value value="157"/>
+<tridas:value value="105"/>
+<tridas:value value="153"/>
+<tridas:value value="155"/>
+<tridas:value value="181"/>
+<tridas:value value="150"/>
+<tridas:value value="151"/>
+<tridas:value value="130"/>
+<tridas:value value="125"/>
+<tridas:value value="86"/>
+<tridas:value value="92"/>
+<tridas:value value="85"/>
+<tridas:value value="122"/>
+<tridas:value value="94"/>
+<tridas:value value="87"/>
+<tridas:value value="69"/>
+<tridas:value value="69"/>
+<tridas:value value="86"/>
+<tridas:value value="104"/>
+<tridas:value value="81"/>
+<tridas:value value="218"/>
+<tridas:value value="94"/>
+<tridas:value value="167"/>
+<tridas:value value="117"/>
+<tridas:value value="115"/>
+<tridas:value value="59"/>
+<tridas:value value="54"/>
+<tridas:value value="68"/>
+<tridas:value value="81"/>
+<tridas:value value="59"/>
+<tridas:value value="64"/>
+<tridas:value value="44"/>
+<tridas:value value="66"/>
+<tridas:value value="57"/>
+<tridas:value value="72"/>
+<tridas:value value="84"/>
+<tridas:value value="64"/>
+<tridas:value value="89"/>
+<tridas:value value="74"/>
+<tridas:value value="65"/>
+<tridas:value value="55"/>
+<tridas:value value="63"/>
+<tridas:value value="74"/>
+<tridas:value value="78"/>
+<tridas:value value="56"/>
+<tridas:value value="89"/>
+<tridas:value value="97"/>
+<tridas:value value="76"/>
+<tridas:value value="79"/>
+<tridas:value value="68"/>
+<tridas:value value="55"/>
+<tridas:value value="62"/>
+<tridas:value value="67"/>
+<tridas:value value="76"/>
+<tridas:value value="75"/>
+<tridas:value value="59"/>
+<tridas:value value="54"/>
+<tridas:value value="55"/>
+<tridas:value value="79"/>
+<tridas:value value="50"/>
+<tridas:value value="52"/>
+<tridas:value value="38"/>
+<tridas:value value="56"/>
+<tridas:value value="56"/>
+<tridas:value value="41"/>
+<tridas:value value="60"/>
+<tridas:value value="73"/>
+<tridas:value value="29"/>
+<tridas:value value="50"/>
+<tridas:value value="73"/>
+<tridas:value value="41"/>
+<tridas:value value="43"/>
+<tridas:value value="53"/>
+<tridas:value value="57"/>
+<tridas:value value="51"/>
+<tridas:value value="41"/>
+<tridas:value value="69"/>
+<tridas:value value="48"/>
+<tridas:value value="44"/>
+<tridas:value value="29"/>
+<tridas:value value="23"/>
+<tridas:value value="24"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMV</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMV</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMV</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.6</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>140</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>113</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1599</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1738</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="133"/>
+<tridas:value value="123"/>
+<tridas:value value="213"/>
+<tridas:value value="168"/>
+<tridas:value value="72"/>
+<tridas:value value="50"/>
+<tridas:value value="64"/>
+<tridas:value value="106"/>
+<tridas:value value="165"/>
+<tridas:value value="174"/>
+<tridas:value value="256"/>
+<tridas:value value="272"/>
+<tridas:value value="177"/>
+<tridas:value value="121"/>
+<tridas:value value="172"/>
+<tridas:value value="121"/>
+<tridas:value value="114"/>
+<tridas:value value="114"/>
+<tridas:value value="117"/>
+<tridas:value value="124"/>
+<tridas:value value="140"/>
+<tridas:value value="120"/>
+<tridas:value value="139"/>
+<tridas:value value="117"/>
+<tridas:value value="141"/>
+<tridas:value value="92"/>
+<tridas:value value="122"/>
+<tridas:value value="124"/>
+<tridas:value value="107"/>
+<tridas:value value="108"/>
+<tridas:value value="114"/>
+<tridas:value value="127"/>
+<tridas:value value="98"/>
+<tridas:value value="87"/>
+<tridas:value value="120"/>
+<tridas:value value="131"/>
+<tridas:value value="107"/>
+<tridas:value value="77"/>
+<tridas:value value="80"/>
+<tridas:value value="97"/>
+<tridas:value value="55"/>
+<tridas:value value="102"/>
+<tridas:value value="76"/>
+<tridas:value value="108"/>
+<tridas:value value="66"/>
+<tridas:value value="53"/>
+<tridas:value value="48"/>
+<tridas:value value="45"/>
+<tridas:value value="53"/>
+<tridas:value value="56"/>
+<tridas:value value="74"/>
+<tridas:value value="91"/>
+<tridas:value value="115"/>
+<tridas:value value="121"/>
+<tridas:value value="117"/>
+<tridas:value value="86"/>
+<tridas:value value="82"/>
+<tridas:value value="73"/>
+<tridas:value value="75"/>
+<tridas:value value="83"/>
+<tridas:value value="86"/>
+<tridas:value value="103"/>
+<tridas:value value="125"/>
+<tridas:value value="144"/>
+<tridas:value value="161"/>
+<tridas:value value="105"/>
+<tridas:value value="89"/>
+<tridas:value value="107"/>
+<tridas:value value="123"/>
+<tridas:value value="160"/>
+<tridas:value value="123"/>
+<tridas:value value="108"/>
+<tridas:value value="111"/>
+<tridas:value value="74"/>
+<tridas:value value="98"/>
+<tridas:value value="94"/>
+<tridas:value value="112"/>
+<tridas:value value="90"/>
+<tridas:value value="110"/>
+<tridas:value value="93"/>
+<tridas:value value="100"/>
+<tridas:value value="118"/>
+<tridas:value value="82"/>
+<tridas:value value="84"/>
+<tridas:value value="113"/>
+<tridas:value value="100"/>
+<tridas:value value="88"/>
+<tridas:value value="82"/>
+<tridas:value value="77"/>
+<tridas:value value="83"/>
+<tridas:value value="85"/>
+<tridas:value value="109"/>
+<tridas:value value="102"/>
+<tridas:value value="115"/>
+<tridas:value value="68"/>
+<tridas:value value="61"/>
+<tridas:value value="64"/>
+<tridas:value value="60"/>
+<tridas:value value="62"/>
+<tridas:value value="74"/>
+<tridas:value value="65"/>
+<tridas:value value="83"/>
+<tridas:value value="82"/>
+<tridas:value value="72"/>
+<tridas:value value="93"/>
+<tridas:value value="102"/>
+<tridas:value value="44"/>
+<tridas:value value="45"/>
+<tridas:value value="53"/>
+<tridas:value value="68"/>
+<tridas:value value="63"/>
+<tridas:value value="53"/>
+<tridas:value value="40"/>
+<tridas:value value="47"/>
+<tridas:value value="71"/>
+<tridas:value value="51"/>
+<tridas:value value="51"/>
+<tridas:value value="44"/>
+<tridas:value value="36"/>
+<tridas:value value="31"/>
+<tridas:value value="27"/>
+<tridas:value value="28"/>
+<tridas:value value="37"/>
+<tridas:value value="32"/>
+<tridas:value value="30"/>
+<tridas:value value="24"/>
+<tridas:value value="40"/>
+<tridas:value value="42"/>
+<tridas:value value="48"/>
+<tridas:value value="53"/>
+<tridas:value value="71"/>
+<tridas:value value="43"/>
+<tridas:value value="39"/>
+<tridas:value value="63"/>
+<tridas:value value="49"/>
+<tridas:value value="56"/>
+<tridas:value value="36"/>
+<tridas:value value="43"/>
+<tridas:value value="46"/>
+<tridas:value value="48"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.4</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMW</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.4</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMW</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.4</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMW</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.4</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>82</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1622</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1703</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="245"/>
+<tridas:value value="211"/>
+<tridas:value value="189"/>
+<tridas:value value="146"/>
+<tridas:value value="115"/>
+<tridas:value value="62"/>
+<tridas:value value="31"/>
+<tridas:value value="39"/>
+<tridas:value value="46"/>
+<tridas:value value="50"/>
+<tridas:value value="66"/>
+<tridas:value value="99"/>
+<tridas:value value="134"/>
+<tridas:value value="118"/>
+<tridas:value value="92"/>
+<tridas:value value="111"/>
+<tridas:value value="155"/>
+<tridas:value value="112"/>
+<tridas:value value="167"/>
+<tridas:value value="113"/>
+<tridas:value value="193"/>
+<tridas:value value="131"/>
+<tridas:value value="134"/>
+<tridas:value value="75"/>
+<tridas:value value="77"/>
+<tridas:value value="58"/>
+<tridas:value value="39"/>
+<tridas:value value="57"/>
+<tridas:value value="49"/>
+<tridas:value value="61"/>
+<tridas:value value="100"/>
+<tridas:value value="105"/>
+<tridas:value value="109"/>
+<tridas:value value="118"/>
+<tridas:value value="103"/>
+<tridas:value value="144"/>
+<tridas:value value="141"/>
+<tridas:value value="130"/>
+<tridas:value value="98"/>
+<tridas:value value="103"/>
+<tridas:value value="88"/>
+<tridas:value value="100"/>
+<tridas:value value="112"/>
+<tridas:value value="137"/>
+<tridas:value value="135"/>
+<tridas:value value="148"/>
+<tridas:value value="159"/>
+<tridas:value value="111"/>
+<tridas:value value="106"/>
+<tridas:value value="88"/>
+<tridas:value value="77"/>
+<tridas:value value="61"/>
+<tridas:value value="43"/>
+<tridas:value value="47"/>
+<tridas:value value="54"/>
+<tridas:value value="101"/>
+<tridas:value value="77"/>
+<tridas:value value="102"/>
+<tridas:value value="110"/>
+<tridas:value value="93"/>
+<tridas:value value="107"/>
+<tridas:value value="99"/>
+<tridas:value value="94"/>
+<tridas:value value="73"/>
+<tridas:value value="55"/>
+<tridas:value value="49"/>
+<tridas:value value="41"/>
+<tridas:value value="51"/>
+<tridas:value value="77"/>
+<tridas:value value="83"/>
+<tridas:value value="95"/>
+<tridas:value value="51"/>
+<tridas:value value="50"/>
+<tridas:value value="58"/>
+<tridas:value value="67"/>
+<tridas:value value="69"/>
+<tridas:value value="94"/>
+<tridas:value value="43"/>
+<tridas:value value="44"/>
+<tridas:value value="49"/>
+<tridas:value value="39"/>
+<tridas:value value="52"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.18</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMX</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.18</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMX</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.18</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMX</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.18</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>59</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1726</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1784</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="252"/>
+<tridas:value value="225"/>
+<tridas:value value="329"/>
+<tridas:value value="272"/>
+<tridas:value value="261"/>
+<tridas:value value="138"/>
+<tridas:value value="287"/>
+<tridas:value value="268"/>
+<tridas:value value="299"/>
+<tridas:value value="285"/>
+<tridas:value value="230"/>
+<tridas:value value="216"/>
+<tridas:value value="251"/>
+<tridas:value value="184"/>
+<tridas:value value="183"/>
+<tridas:value value="143"/>
+<tridas:value value="171"/>
+<tridas:value value="179"/>
+<tridas:value value="140"/>
+<tridas:value value="179"/>
+<tridas:value value="172"/>
+<tridas:value value="173"/>
+<tridas:value value="141"/>
+<tridas:value value="117"/>
+<tridas:value value="148"/>
+<tridas:value value="126"/>
+<tridas:value value="116"/>
+<tridas:value value="95"/>
+<tridas:value value="103"/>
+<tridas:value value="91"/>
+<tridas:value value="118"/>
+<tridas:value value="129"/>
+<tridas:value value="131"/>
+<tridas:value value="132"/>
+<tridas:value value="150"/>
+<tridas:value value="151"/>
+<tridas:value value="142"/>
+<tridas:value value="174"/>
+<tridas:value value="103"/>
+<tridas:value value="170"/>
+<tridas:value value="127"/>
+<tridas:value value="98"/>
+<tridas:value value="140"/>
+<tridas:value value="147"/>
+<tridas:value value="176"/>
+<tridas:value value="146"/>
+<tridas:value value="121"/>
+<tridas:value value="134"/>
+<tridas:value value="141"/>
+<tridas:value value="127"/>
+<tridas:value value="84"/>
+<tridas:value value="92"/>
+<tridas:value value="98"/>
+<tridas:value value="89"/>
+<tridas:value value="98"/>
+<tridas:value value="95"/>
+<tridas:value value="84"/>
+<tridas:value value="99"/>
+<tridas:value value="80"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>exportDCCD:SALVIAC.ROQUEBRUNE.19</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">Elem_exportDCCD:5YZMY</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_SALVIAC.ROQUEBRUNE.19</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_exportDCCD:5YZMY</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_SALVIAC.ROQUEBRUNE.19</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_exportDCCD:5YZMY</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_SALVIAC.ROQUEBRUNE.19</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>48</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1733</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1780</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="185"/>
+<tridas:value value="160"/>
+<tridas:value value="188"/>
+<tridas:value value="154"/>
+<tridas:value value="109"/>
+<tridas:value value="120"/>
+<tridas:value value="96"/>
+<tridas:value value="110"/>
+<tridas:value value="104"/>
+<tridas:value value="104"/>
+<tridas:value value="126"/>
+<tridas:value value="96"/>
+<tridas:value value="85"/>
+<tridas:value value="94"/>
+<tridas:value value="87"/>
+<tridas:value value="71"/>
+<tridas:value value="58"/>
+<tridas:value value="90"/>
+<tridas:value value="76"/>
+<tridas:value value="50"/>
+<tridas:value value="50"/>
+<tridas:value value="57"/>
+<tridas:value value="49"/>
+<tridas:value value="62"/>
+<tridas:value value="146"/>
+<tridas:value value="121"/>
+<tridas:value value="107"/>
+<tridas:value value="125"/>
+<tridas:value value="159"/>
+<tridas:value value="151"/>
+<tridas:value value="241"/>
+<tridas:value value="202"/>
+<tridas:value value="164"/>
+<tridas:value value="139"/>
+<tridas:value value="107"/>
+<tridas:value value="132"/>
+<tridas:value value="302"/>
+<tridas:value value="296"/>
+<tridas:value value="197"/>
+<tridas:value value="195"/>
+<tridas:value value="206"/>
+<tridas:value value="168"/>
+<tridas:value value="105"/>
+<tridas:value value="91"/>
+<tridas:value value="124"/>
+<tridas:value value="79"/>
+<tridas:value value="89"/>
+<tridas:value value="124"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+</tridas:object>
+
+</tridas:project>
+</tridas:tridas>

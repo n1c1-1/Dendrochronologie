@@ -1,0 +1,24 @@
+﻿Installation DeepCS-TRD fonctionnelle (ICIAP 2025) — notes
+==========================================================
+Depot : https://github.com/hmarichal93/deepcstrd  (+ cstrd_ipol, uruDendro)
+Poids : via Git LFS -> https://media.githubusercontent.com/media/hmarichal93/deepcstrd/main/models/deep_cstrd/<nom>.pth
+
+Correctifs necessaires (le code vise Shapely 1.7, incompatible Python 3.13) :
+ - Shapely >= 2 interdit de sous-classer les geometries : LineString.__new__
+   renvoie toujours un LineString. Classes Curve, Ray et Ring reecrites en
+   enveloppes a delegation (classe GeomWrapper ajoutee dans
+   cstrd/cross_section_tree_ring_detection/filter_edges.py).
+ - garde-fou sur les courbes nulles dans sampling.compute_intersection.
+ - encodeur : les poids publies sont resnet18, pas le resnet34 par defaut
+   -> passer --encoder resnet18
+ - dependances : torch (cpu), segmentation-models-pytorch, opencv-contrib-python,
+   torchinfo, tensorboard, pandas, shapely, natsort
+
+Commande validee :
+  python main.py inference --input input/poutre2.png --cx 556 --cy 828 \
+    --output_dir ./output/xxx --root ./ \
+    --weights_path ./models/deep_cstrd/256_gleditsia_1504.pth \
+    --encoder resnet18 --tile_size 256 --prediction_map_threshold 0.10
+
+Resultat sur DSC03721 : 0 cerne (3 modeles testes).
+Sur leur image de test F02c : delineation quasi parfaite -> l'installation est saine.

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<tridas:tridas xmlns:tridas="http://www.tridas.org/1.2.2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gml="http://www.opengis.net/gml">
+<tridas:project >
+<tridas:title>CAHORS (F-LOT) COLLEGE UNIVERSITAIRE PELEGRI - Midi-Pyrenees</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">P_CAHORS (F-LOT) COLLEGE UNIVERSITAIRE PELEGRI_OG__5YZLO</tridas:identifier>
+<tridas:createdTimestamp>2012-05-27T08:00:00Z</tridas:createdTimestamp>
+<tridas:lastModifiedTimestamp>2012-05-27T08:00:00Z</tridas:lastModifiedTimestamp>
+<tridas:comments>Merci de citer les auteurs. Données publiques, rapport d'analyse, justification de la construction et de la datation des chronologies, sur http://patrimoines.midipyrenees.fr/fileadmin/DOC_LIE/IVR73/IA46ANEX/IA46000018_01.pdf</tridas:comments>
+<tridas:type>DATING</tridas:type>
+<tridas:description>Collège universitaire, prévue par le testament de 1356 de Raymond de Pelegri, à Cahors (Lot), région Midi-Pyrénées, notice descriptive : http://patrimoines.midipyrenees.fr/fr/rechercher/recherche-base-de-donnees/index.html?notice=IA46000018</tridas:description>
+<tridas:file xlink:href="CAHORS (F-LOT) COLLEGE UNIVERSITAIRE PELEGRI.txt" />
+<tridas:laboratory>
+<tridas:name>F - CEDRE - BESANCON</tridas:name>
+<tridas:address/>
+</tridas:laboratory>
+<tridas:category>BUILT HERITAGE</tridas:category>
+<tridas:investigator>PERRAULT (CHRISTOPHE)</tridas:investigator>
+<tridas:period>2010</tridas:period>
+<tridas:commissioner>http://patrimoines.midipyrenees.fr/</tridas:commissioner>
+<tridas:reference>RRRR</tridas:reference>
+
+
+<tridas:object>
+<tridas:title>CAHORS (F-LOT) COLLEGE UNIVERSITAIRE PELEGRI</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">G_OG_5YZLO</tridas:identifier>
+<tridas:type>BUILDING</tridas:type>
+<tridas:location>
+<tridas:locationGeometry>
+<gml:Point srsName="WGS84">
+<gml:pos>1.4426754564739 44.4493723835228</gml:pos>
+</gml:Point>
+</tridas:locationGeometry>
+<tridas:locationType>location of use (static)</tridas:locationType>
+<tridas:locationPrecision>0.02</tridas:locationPrecision>
+<tridas:address>
+<tridas:addressLine1>COLLEGE UNIVERSITAIRE PELEGRI</tridas:addressLine1>
+<tridas:cityOrTown>CAHORS</tridas:cityOrTown>
+<tridas:country>FRANCE</tridas:country>
+</tridas:address>
+</tridas:location>
+
+<tridas:element>
+<tridas:title>E_CAHORS.489REGOURD.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.489REGOURD.2</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.489REGOURD.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.489REGOURD.2</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.489REGOURD.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.489REGOURD.2</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.489REGOURD.2</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>68</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1372</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1439</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="405"/>
+<tridas:value value="510"/>
+<tridas:value value="652"/>
+<tridas:value value="432"/>
+<tridas:value value="390"/>
+<tridas:value value="185"/>
+<tridas:value value="503"/>
+<tridas:value value="535"/>
+<tridas:value value="333"/>
+<tridas:value value="267"/>
+<tridas:value value="339"/>
+<tridas:value value="526"/>
+<tridas:value value="369"/>
+<tridas:value value="327"/>
+<tridas:value value="508"/>
+<tridas:value value="575"/>
+<tridas:value value="752"/>
+<tridas:value value="762"/>
+<tridas:value value="599"/>
+<tridas:value value="694"/>
+<tridas:value value="553"/>
+<tridas:value value="559"/>
+<tridas:value value="429"/>
+<tridas:value value="362"/>
+<tridas:value value="400"/>
+<tridas:value value="350"/>
+<tridas:value value="353"/>
+<tridas:value value="289"/>
+<tridas:value value="344"/>
+<tridas:value value="433"/>
+<tridas:value value="530"/>
+<tridas:value value="463"/>
+<tridas:value value="539"/>
+<tridas:value value="539"/>
+<tridas:value value="385"/>
+<tridas:value value="441"/>
+<tridas:value value="389"/>
+<tridas:value value="453"/>
+<tridas:value value="397"/>
+<tridas:value value="334"/>
+<tridas:value value="258"/>
+<tridas:value value="235"/>
+<tridas:value value="244"/>
+<tridas:value value="232"/>
+<tridas:value value="236"/>
+<tridas:value value="227"/>
+<tridas:value value="280"/>
+<tridas:value value="181"/>
+<tridas:value value="205"/>
+<tridas:value value="271"/>
+<tridas:value value="165"/>
+<tridas:value value="220"/>
+<tridas:value value="267"/>
+<tridas:value value="211"/>
+<tridas:value value="211"/>
+<tridas:value value="209"/>
+<tridas:value value="244"/>
+<tridas:value value="192"/>
+<tridas:value value="214"/>
+<tridas:value value="315"/>
+<tridas:value value="237"/>
+<tridas:value value="270"/>
+<tridas:value value="177"/>
+<tridas:value value="247"/>
+<tridas:value value="248"/>
+<tridas:value value="281"/>
+<tridas:value value="247"/>
+<tridas:value value="213"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+</tridas:object>
+
+</tridas:project>
+</tridas:tridas>

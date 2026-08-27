@@ -1,0 +1,16 @@
+# Fins de ligne normalisees en LF dans le depot, quel que soit le systeme
+* text=auto eol=lf
+
+# Les mesures du referentiel sont du texte, mais leur mise en colonnes est
+# significative : pas de normalisation agressive.
+*.rwl text eol=lf
+*.txt text eol=lf
+
+# Binaires : ne jamais convertir
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary
+*.npy binary
+*.npz binary
+*.zip binary

@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 nicolas
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+La licence MIT ci-dessus couvre le CODE de ce depot, pas les donnees.
+
+referentiel/46DENDRO/ : chronologies de chene du Lot mesurees par Christophe
+Perrault et Olivier Girardclos (CEDRE, Besancon) pour l'Inventaire general du
+patrimoine culturel de la Region Midi-Pyrenees. Donnees publiques dont les
+metadonnees demandent la citation des auteurs. Detail dans
+referentiel/SOURCES.md.
+
+referentiel_itrdb/ : International Tree-Ring Data Bank, NOAA / NCEI,
+domaine public.
+
+livrables/cernes_*.csv et travail4/*/projets/*.json : mesures de cernes
+produites pour ce projet, releve original reutilisable avec citation.

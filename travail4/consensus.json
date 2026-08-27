@@ -1,0 +1,16 @@
+{
+ "debut": 1401,
+ "fin": 1471,
+ "nb": 8,
+ "nser": 82,
+ "tmoy": 1.5030909486678263,
+ "glk": 53.01873698820264,
+ "retires": [
+  36,
+  72
+ ],
+ "seuil_nb": 6.0,
+ "seuil_glk": 59.03835721291443,
+ "verdict": "insuffisant",
+ "validation_pct": 44.44444444444444
+}

@@ -1,0 +1,1515 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<tridas:tridas xmlns:tridas="http://www.tridas.org/1.2.2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gml="http://www.opengis.net/gml">
+<tridas:project >
+<tridas:title>COURS (F-LOT) GRANGE CRUCK (ST MICHEL) - Midi-Pyrenees</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">P_COURS (F-LOT) GRANGE CRUCK (ST MICHEL)_OG__5YZLX</tridas:identifier>
+<tridas:createdTimestamp>2012-05-27T08:00:00Z</tridas:createdTimestamp>
+<tridas:lastModifiedTimestamp>2012-05-27T08:00:00Z</tridas:lastModifiedTimestamp>
+<tridas:comments>Merci de citer les auteurs. Données publiques, rapport d'analyse, justification de la construction et de la datation des chronologies, sur http://patrimoines.midipyrenees.fr/fileadmin/DOC_LIE/IVR73/IA46ANEX/IA46101393_01.pdf</tridas:comments>
+<tridas:type>DATING</tridas:type>
+<tridas:description>Grange de ferme, charpente de type cruck à arbalétriers courbes, St Michel de Cours (Lot), région Midi-Pyrénées, notice descriptive : http://patrimoines.midipyrenees.fr/fr/rechercher/recherche-base-de-donnees/index.html?notice=IA46101393</tridas:description>
+<tridas:file xlink:href="COURS (F-LOT) GRANGE CRUCK (ST MICHEL).txt" />
+<tridas:laboratory>
+<tridas:name>F - CEDRE - BESANCON</tridas:name>
+<tridas:address/>
+</tridas:laboratory>
+<tridas:category>BUILT HERITAGE</tridas:category>
+<tridas:investigator>PERRAULT (CHRISTOPHE)</tridas:investigator>
+<tridas:period>2010</tridas:period>
+<tridas:commissioner>http://patrimoines.midipyrenees.fr/</tridas:commissioner>
+<tridas:reference>RRRR</tridas:reference>
+
+
+<tridas:object>
+<tridas:title>COURS (F-LOT) GRANGE CRUCK (ST MICHEL)</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">G_OG_5YZLX</tridas:identifier>
+<tridas:type>BARN</tridas:type>
+<tridas:location>
+<tridas:locationGeometry>
+<gml:Point srsName="WGS84">
+<gml:pos>1.51853489074821 44.5268857366136</gml:pos>
+</gml:Point>
+</tridas:locationGeometry>
+<tridas:locationType>location of use (static)</tridas:locationType>
+<tridas:locationPrecision>0.02</tridas:locationPrecision>
+<tridas:address>
+<tridas:addressLine1>GRANGE CRUCK ST MICHEL</tridas:addressLine1>
+<tridas:cityOrTown>COURS</tridas:cityOrTown>
+<tridas:country>FRANCE</tridas:country>
+</tridas:address>
+</tridas:location>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.3</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.3</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.3</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.3</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>43</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>16</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1687</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1729</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="527"/>
+<tridas:value value="648"/>
+<tridas:value value="735"/>
+<tridas:value value="677"/>
+<tridas:value value="701"/>
+<tridas:value value="323"/>
+<tridas:value value="530"/>
+<tridas:value value="495"/>
+<tridas:value value="570"/>
+<tridas:value value="711"/>
+<tridas:value value="625"/>
+<tridas:value value="575"/>
+<tridas:value value="568"/>
+<tridas:value value="485"/>
+<tridas:value value="400"/>
+<tridas:value value="91"/>
+<tridas:value value="175"/>
+<tridas:value value="131"/>
+<tridas:value value="71"/>
+<tridas:value value="111"/>
+<tridas:value value="123"/>
+<tridas:value value="176"/>
+<tridas:value value="102"/>
+<tridas:value value="108"/>
+<tridas:value value="111"/>
+<tridas:value value="91"/>
+<tridas:value value="118"/>
+<tridas:value value="116"/>
+<tridas:value value="59"/>
+<tridas:value value="73"/>
+<tridas:value value="85"/>
+<tridas:value value="109"/>
+<tridas:value value="70"/>
+<tridas:value value="77"/>
+<tridas:value value="146"/>
+<tridas:value value="126"/>
+<tridas:value value="74"/>
+<tridas:value value="68"/>
+<tridas:value value="76"/>
+<tridas:value value="92"/>
+<tridas:value value="79"/>
+<tridas:value value="69"/>
+<tridas:value value="51"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.10</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.10</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.10</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.10</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.10</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.10</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.10</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>68</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>65</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1645</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1712</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="586"/>
+<tridas:value value="243"/>
+<tridas:value value="476"/>
+<tridas:value value="463"/>
+<tridas:value value="355"/>
+<tridas:value value="305"/>
+<tridas:value value="105"/>
+<tridas:value value="324"/>
+<tridas:value value="320"/>
+<tridas:value value="396"/>
+<tridas:value value="378"/>
+<tridas:value value="325"/>
+<tridas:value value="390"/>
+<tridas:value value="337"/>
+<tridas:value value="260"/>
+<tridas:value value="407"/>
+<tridas:value value="253"/>
+<tridas:value value="172"/>
+<tridas:value value="237"/>
+<tridas:value value="434"/>
+<tridas:value value="145"/>
+<tridas:value value="223"/>
+<tridas:value value="148"/>
+<tridas:value value="109"/>
+<tridas:value value="238"/>
+<tridas:value value="133"/>
+<tridas:value value="141"/>
+<tridas:value value="101"/>
+<tridas:value value="116"/>
+<tridas:value value="82"/>
+<tridas:value value="75"/>
+<tridas:value value="100"/>
+<tridas:value value="91"/>
+<tridas:value value="141"/>
+<tridas:value value="126"/>
+<tridas:value value="121"/>
+<tridas:value value="66"/>
+<tridas:value value="62"/>
+<tridas:value value="97"/>
+<tridas:value value="58"/>
+<tridas:value value="57"/>
+<tridas:value value="52"/>
+<tridas:value value="127"/>
+<tridas:value value="58"/>
+<tridas:value value="40"/>
+<tridas:value value="65"/>
+<tridas:value value="53"/>
+<tridas:value value="90"/>
+<tridas:value value="44"/>
+<tridas:value value="48"/>
+<tridas:value value="76"/>
+<tridas:value value="63"/>
+<tridas:value value="58"/>
+<tridas:value value="68"/>
+<tridas:value value="53"/>
+<tridas:value value="39"/>
+<tridas:value value="79"/>
+<tridas:value value="49"/>
+<tridas:value value="46"/>
+<tridas:value value="45"/>
+<tridas:value value="45"/>
+<tridas:value value="54"/>
+<tridas:value value="68"/>
+<tridas:value value="72"/>
+<tridas:value value="33"/>
+<tridas:value value="44"/>
+<tridas:value value="54"/>
+<tridas:value value="69"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.7B</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.7B</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.7B</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.7B</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.7B</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.7B</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.7B</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>33</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>19</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1669</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1701</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="231"/>
+<tridas:value value="226"/>
+<tridas:value value="204"/>
+<tridas:value value="172"/>
+<tridas:value value="242"/>
+<tridas:value value="312"/>
+<tridas:value value="353"/>
+<tridas:value value="446"/>
+<tridas:value value="482"/>
+<tridas:value value="463"/>
+<tridas:value value="380"/>
+<tridas:value value="326"/>
+<tridas:value value="126"/>
+<tridas:value value="132"/>
+<tridas:value value="284"/>
+<tridas:value value="129"/>
+<tridas:value value="212"/>
+<tridas:value value="304"/>
+<tridas:value value="269"/>
+<tridas:value value="281"/>
+<tridas:value value="95"/>
+<tridas:value value="113"/>
+<tridas:value value="174"/>
+<tridas:value value="321"/>
+<tridas:value value="105"/>
+<tridas:value value="129"/>
+<tridas:value value="184"/>
+<tridas:value value="302"/>
+<tridas:value value="100"/>
+<tridas:value value="146"/>
+<tridas:value value="152"/>
+<tridas:value value="93"/>
+<tridas:value value="124"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.4</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.4</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.4</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.4</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.4</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.4</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.4</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>73</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>57</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1401</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1473</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="174"/>
+<tridas:value value="215"/>
+<tridas:value value="225"/>
+<tridas:value value="264"/>
+<tridas:value value="238"/>
+<tridas:value value="232"/>
+<tridas:value value="180"/>
+<tridas:value value="169"/>
+<tridas:value value="347"/>
+<tridas:value value="234"/>
+<tridas:value value="254"/>
+<tridas:value value="276"/>
+<tridas:value value="150"/>
+<tridas:value value="146"/>
+<tridas:value value="119"/>
+<tridas:value value="98"/>
+<tridas:value value="104"/>
+<tridas:value value="117"/>
+<tridas:value value="103"/>
+<tridas:value value="99"/>
+<tridas:value value="149"/>
+<tridas:value value="150"/>
+<tridas:value value="136"/>
+<tridas:value value="105"/>
+<tridas:value value="101"/>
+<tridas:value value="101"/>
+<tridas:value value="124"/>
+<tridas:value value="134"/>
+<tridas:value value="97"/>
+<tridas:value value="96"/>
+<tridas:value value="107"/>
+<tridas:value value="145"/>
+<tridas:value value="145"/>
+<tridas:value value="104"/>
+<tridas:value value="123"/>
+<tridas:value value="116"/>
+<tridas:value value="101"/>
+<tridas:value value="119"/>
+<tridas:value value="102"/>
+<tridas:value value="77"/>
+<tridas:value value="64"/>
+<tridas:value value="55"/>
+<tridas:value value="64"/>
+<tridas:value value="86"/>
+<tridas:value value="67"/>
+<tridas:value value="55"/>
+<tridas:value value="51"/>
+<tridas:value value="48"/>
+<tridas:value value="47"/>
+<tridas:value value="54"/>
+<tridas:value value="55"/>
+<tridas:value value="52"/>
+<tridas:value value="59"/>
+<tridas:value value="59"/>
+<tridas:value value="70"/>
+<tridas:value value="90"/>
+<tridas:value value="71"/>
+<tridas:value value="111"/>
+<tridas:value value="97"/>
+<tridas:value value="88"/>
+<tridas:value value="62"/>
+<tridas:value value="64"/>
+<tridas:value value="82"/>
+<tridas:value value="82"/>
+<tridas:value value="76"/>
+<tridas:value value="94"/>
+<tridas:value value="76"/>
+<tridas:value value="86"/>
+<tridas:value value="84"/>
+<tridas:value value="86"/>
+<tridas:value value="100"/>
+<tridas:value value="44"/>
+<tridas:value value="105"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.13</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.13</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.13</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.13</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.13</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.13</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.13</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>81</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1387</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1467</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="269"/>
+<tridas:value value="287"/>
+<tridas:value value="253"/>
+<tridas:value value="328"/>
+<tridas:value value="320"/>
+<tridas:value value="259"/>
+<tridas:value value="236"/>
+<tridas:value value="218"/>
+<tridas:value value="267"/>
+<tridas:value value="216"/>
+<tridas:value value="165"/>
+<tridas:value value="178"/>
+<tridas:value value="165"/>
+<tridas:value value="134"/>
+<tridas:value value="136"/>
+<tridas:value value="165"/>
+<tridas:value value="195"/>
+<tridas:value value="201"/>
+<tridas:value value="121"/>
+<tridas:value value="114"/>
+<tridas:value value="130"/>
+<tridas:value value="153"/>
+<tridas:value value="129"/>
+<tridas:value value="112"/>
+<tridas:value value="98"/>
+<tridas:value value="101"/>
+<tridas:value value="100"/>
+<tridas:value value="110"/>
+<tridas:value value="105"/>
+<tridas:value value="94"/>
+<tridas:value value="105"/>
+<tridas:value value="128"/>
+<tridas:value value="84"/>
+<tridas:value value="87"/>
+<tridas:value value="128"/>
+<tridas:value value="109"/>
+<tridas:value value="130"/>
+<tridas:value value="128"/>
+<tridas:value value="118"/>
+<tridas:value value="91"/>
+<tridas:value value="79"/>
+<tridas:value value="88"/>
+<tridas:value value="79"/>
+<tridas:value value="60"/>
+<tridas:value value="81"/>
+<tridas:value value="72"/>
+<tridas:value value="65"/>
+<tridas:value value="64"/>
+<tridas:value value="63"/>
+<tridas:value value="61"/>
+<tridas:value value="73"/>
+<tridas:value value="69"/>
+<tridas:value value="70"/>
+<tridas:value value="85"/>
+<tridas:value value="73"/>
+<tridas:value value="68"/>
+<tridas:value value="67"/>
+<tridas:value value="65"/>
+<tridas:value value="60"/>
+<tridas:value value="63"/>
+<tridas:value value="64"/>
+<tridas:value value="57"/>
+<tridas:value value="76"/>
+<tridas:value value="65"/>
+<tridas:value value="72"/>
+<tridas:value value="62"/>
+<tridas:value value="76"/>
+<tridas:value value="61"/>
+<tridas:value value="78"/>
+<tridas:value value="50"/>
+<tridas:value value="52"/>
+<tridas:value value="76"/>
+<tridas:value value="67"/>
+<tridas:value value="67"/>
+<tridas:value value="69"/>
+<tridas:value value="58"/>
+<tridas:value value="59"/>
+<tridas:value value="64"/>
+<tridas:value value="73"/>
+<tridas:value value="68"/>
+<tridas:value value="60"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.12</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.12</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.12</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.12</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.12</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.12</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.12</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>122</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>103</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1371</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1492</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="281"/>
+<tridas:value value="364"/>
+<tridas:value value="359"/>
+<tridas:value value="359"/>
+<tridas:value value="257"/>
+<tridas:value value="249"/>
+<tridas:value value="250"/>
+<tridas:value value="275"/>
+<tridas:value value="319"/>
+<tridas:value value="254"/>
+<tridas:value value="284"/>
+<tridas:value value="263"/>
+<tridas:value value="326"/>
+<tridas:value value="257"/>
+<tridas:value value="222"/>
+<tridas:value value="253"/>
+<tridas:value value="214"/>
+<tridas:value value="260"/>
+<tridas:value value="188"/>
+<tridas:value value="257"/>
+<tridas:value value="250"/>
+<tridas:value value="228"/>
+<tridas:value value="156"/>
+<tridas:value value="234"/>
+<tridas:value value="223"/>
+<tridas:value value="171"/>
+<tridas:value value="144"/>
+<tridas:value value="136"/>
+<tridas:value value="127"/>
+<tridas:value value="153"/>
+<tridas:value value="132"/>
+<tridas:value value="143"/>
+<tridas:value value="146"/>
+<tridas:value value="178"/>
+<tridas:value value="109"/>
+<tridas:value value="109"/>
+<tridas:value value="90"/>
+<tridas:value value="121"/>
+<tridas:value value="105"/>
+<tridas:value value="167"/>
+<tridas:value value="159"/>
+<tridas:value value="141"/>
+<tridas:value value="142"/>
+<tridas:value value="150"/>
+<tridas:value value="133"/>
+<tridas:value value="144"/>
+<tridas:value value="151"/>
+<tridas:value value="143"/>
+<tridas:value value="157"/>
+<tridas:value value="85"/>
+<tridas:value value="112"/>
+<tridas:value value="112"/>
+<tridas:value value="130"/>
+<tridas:value value="118"/>
+<tridas:value value="154"/>
+<tridas:value value="168"/>
+<tridas:value value="110"/>
+<tridas:value value="155"/>
+<tridas:value value="125"/>
+<tridas:value value="89"/>
+<tridas:value value="126"/>
+<tridas:value value="105"/>
+<tridas:value value="138"/>
+<tridas:value value="112"/>
+<tridas:value value="129"/>
+<tridas:value value="132"/>
+<tridas:value value="163"/>
+<tridas:value value="145"/>
+<tridas:value value="121"/>
+<tridas:value value="177"/>
+<tridas:value value="94"/>
+<tridas:value value="77"/>
+<tridas:value value="100"/>
+<tridas:value value="83"/>
+<tridas:value value="69"/>
+<tridas:value value="97"/>
+<tridas:value value="64"/>
+<tridas:value value="65"/>
+<tridas:value value="79"/>
+<tridas:value value="78"/>
+<tridas:value value="76"/>
+<tridas:value value="61"/>
+<tridas:value value="77"/>
+<tridas:value value="76"/>
+<tridas:value value="94"/>
+<tridas:value value="90"/>
+<tridas:value value="82"/>
+<tridas:value value="78"/>
+<tridas:value value="84"/>
+<tridas:value value="67"/>
+<tridas:value value="63"/>
+<tridas:value value="54"/>
+<tridas:value value="84"/>
+<tridas:value value="74"/>
+<tridas:value value="91"/>
+<tridas:value value="81"/>
+<tridas:value value="65"/>
+<tridas:value value="78"/>
+<tridas:value value="74"/>
+<tridas:value value="77"/>
+<tridas:value value="89"/>
+<tridas:value value="58"/>
+<tridas:value value="61"/>
+<tridas:value value="67"/>
+<tridas:value value="57"/>
+<tridas:value value="48"/>
+<tridas:value value="60"/>
+<tridas:value value="78"/>
+<tridas:value value="70"/>
+<tridas:value value="83"/>
+<tridas:value value="108"/>
+<tridas:value value="78"/>
+<tridas:value value="61"/>
+<tridas:value value="77"/>
+<tridas:value value="74"/>
+<tridas:value value="76"/>
+<tridas:value value="90"/>
+<tridas:value value="87"/>
+<tridas:value value="97"/>
+<tridas:value value="91"/>
+<tridas:value value="78"/>
+<tridas:value value="40"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.11</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.11</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.11</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.11</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.11</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.11</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.11</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>99</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>85</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1383</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1481</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="99"/>
+<tridas:value value="76"/>
+<tridas:value value="77"/>
+<tridas:value value="167"/>
+<tridas:value value="171"/>
+<tridas:value value="289"/>
+<tridas:value value="150"/>
+<tridas:value value="205"/>
+<tridas:value value="243"/>
+<tridas:value value="141"/>
+<tridas:value value="105"/>
+<tridas:value value="117"/>
+<tridas:value value="120"/>
+<tridas:value value="84"/>
+<tridas:value value="82"/>
+<tridas:value value="86"/>
+<tridas:value value="86"/>
+<tridas:value value="51"/>
+<tridas:value value="29"/>
+<tridas:value value="47"/>
+<tridas:value value="89"/>
+<tridas:value value="209"/>
+<tridas:value value="247"/>
+<tridas:value value="275"/>
+<tridas:value value="141"/>
+<tridas:value value="205"/>
+<tridas:value value="211"/>
+<tridas:value value="293"/>
+<tridas:value value="167"/>
+<tridas:value value="174"/>
+<tridas:value value="126"/>
+<tridas:value value="98"/>
+<tridas:value value="90"/>
+<tridas:value value="87"/>
+<tridas:value value="68"/>
+<tridas:value value="138"/>
+<tridas:value value="167"/>
+<tridas:value value="182"/>
+<tridas:value value="131"/>
+<tridas:value value="88"/>
+<tridas:value value="90"/>
+<tridas:value value="116"/>
+<tridas:value value="109"/>
+<tridas:value value="110"/>
+<tridas:value value="113"/>
+<tridas:value value="133"/>
+<tridas:value value="105"/>
+<tridas:value value="73"/>
+<tridas:value value="109"/>
+<tridas:value value="98"/>
+<tridas:value value="197"/>
+<tridas:value value="122"/>
+<tridas:value value="89"/>
+<tridas:value value="75"/>
+<tridas:value value="75"/>
+<tridas:value value="71"/>
+<tridas:value value="58"/>
+<tridas:value value="75"/>
+<tridas:value value="69"/>
+<tridas:value value="58"/>
+<tridas:value value="64"/>
+<tridas:value value="73"/>
+<tridas:value value="52"/>
+<tridas:value value="63"/>
+<tridas:value value="64"/>
+<tridas:value value="43"/>
+<tridas:value value="54"/>
+<tridas:value value="53"/>
+<tridas:value value="61"/>
+<tridas:value value="50"/>
+<tridas:value value="62"/>
+<tridas:value value="65"/>
+<tridas:value value="141"/>
+<tridas:value value="164"/>
+<tridas:value value="175"/>
+<tridas:value value="150"/>
+<tridas:value value="126"/>
+<tridas:value value="95"/>
+<tridas:value value="75"/>
+<tridas:value value="51"/>
+<tridas:value value="67"/>
+<tridas:value value="71"/>
+<tridas:value value="61"/>
+<tridas:value value="72"/>
+<tridas:value value="55"/>
+<tridas:value value="60"/>
+<tridas:value value="52"/>
+<tridas:value value="40"/>
+<tridas:value value="35"/>
+<tridas:value value="33"/>
+<tridas:value value="55"/>
+<tridas:value value="41"/>
+<tridas:value value="44"/>
+<tridas:value value="32"/>
+<tridas:value value="32"/>
+<tridas:value value="29"/>
+<tridas:value value="42"/>
+<tridas:value value="55"/>
+<tridas:value value="132"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.8</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.8</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.8</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.8</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>136</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>95</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1367</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1502</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="165"/>
+<tridas:value value="289"/>
+<tridas:value value="124"/>
+<tridas:value value="121"/>
+<tridas:value value="131"/>
+<tridas:value value="134"/>
+<tridas:value value="110"/>
+<tridas:value value="173"/>
+<tridas:value value="94"/>
+<tridas:value value="79"/>
+<tridas:value value="59"/>
+<tridas:value value="95"/>
+<tridas:value value="101"/>
+<tridas:value value="76"/>
+<tridas:value value="61"/>
+<tridas:value value="52"/>
+<tridas:value value="72"/>
+<tridas:value value="53"/>
+<tridas:value value="52"/>
+<tridas:value value="63"/>
+<tridas:value value="75"/>
+<tridas:value value="74"/>
+<tridas:value value="88"/>
+<tridas:value value="120"/>
+<tridas:value value="137"/>
+<tridas:value value="122"/>
+<tridas:value value="99"/>
+<tridas:value value="116"/>
+<tridas:value value="95"/>
+<tridas:value value="81"/>
+<tridas:value value="83"/>
+<tridas:value value="83"/>
+<tridas:value value="68"/>
+<tridas:value value="64"/>
+<tridas:value value="65"/>
+<tridas:value value="89"/>
+<tridas:value value="94"/>
+<tridas:value value="122"/>
+<tridas:value value="123"/>
+<tridas:value value="117"/>
+<tridas:value value="106"/>
+<tridas:value value="128"/>
+<tridas:value value="120"/>
+<tridas:value value="157"/>
+<tridas:value value="117"/>
+<tridas:value value="97"/>
+<tridas:value value="71"/>
+<tridas:value value="69"/>
+<tridas:value value="88"/>
+<tridas:value value="60"/>
+<tridas:value value="50"/>
+<tridas:value value="74"/>
+<tridas:value value="65"/>
+<tridas:value value="93"/>
+<tridas:value value="119"/>
+<tridas:value value="70"/>
+<tridas:value value="70"/>
+<tridas:value value="79"/>
+<tridas:value value="67"/>
+<tridas:value value="67"/>
+<tridas:value value="73"/>
+<tridas:value value="80"/>
+<tridas:value value="63"/>
+<tridas:value value="47"/>
+<tridas:value value="67"/>
+<tridas:value value="66"/>
+<tridas:value value="79"/>
+<tridas:value value="72"/>
+<tridas:value value="72"/>
+<tridas:value value="83"/>
+<tridas:value value="82"/>
+<tridas:value value="77"/>
+<tridas:value value="71"/>
+<tridas:value value="76"/>
+<tridas:value value="69"/>
+<tridas:value value="60"/>
+<tridas:value value="76"/>
+<tridas:value value="58"/>
+<tridas:value value="52"/>
+<tridas:value value="59"/>
+<tridas:value value="54"/>
+<tridas:value value="55"/>
+<tridas:value value="72"/>
+<tridas:value value="46"/>
+<tridas:value value="56"/>
+<tridas:value value="46"/>
+<tridas:value value="55"/>
+<tridas:value value="47"/>
+<tridas:value value="54"/>
+<tridas:value value="51"/>
+<tridas:value value="45"/>
+<tridas:value value="59"/>
+<tridas:value value="60"/>
+<tridas:value value="54"/>
+<tridas:value value="38"/>
+<tridas:value value="39"/>
+<tridas:value value="46"/>
+<tridas:value value="42"/>
+<tridas:value value="45"/>
+<tridas:value value="48"/>
+<tridas:value value="37"/>
+<tridas:value value="46"/>
+<tridas:value value="48"/>
+<tridas:value value="47"/>
+<tridas:value value="42"/>
+<tridas:value value="30"/>
+<tridas:value value="53"/>
+<tridas:value value="50"/>
+<tridas:value value="73"/>
+<tridas:value value="52"/>
+<tridas:value value="47"/>
+<tridas:value value="41"/>
+<tridas:value value="42"/>
+<tridas:value value="47"/>
+<tridas:value value="68"/>
+<tridas:value value="56"/>
+<tridas:value value="52"/>
+<tridas:value value="54"/>
+<tridas:value value="49"/>
+<tridas:value value="53"/>
+<tridas:value value="71"/>
+<tridas:value value="75"/>
+<tridas:value value="78"/>
+<tridas:value value="84"/>
+<tridas:value value="67"/>
+<tridas:value value="75"/>
+<tridas:value value="91"/>
+<tridas:value value="126"/>
+<tridas:value value="110"/>
+<tridas:value value="94"/>
+<tridas:value value="60"/>
+<tridas:value value="61"/>
+<tridas:value value="82"/>
+<tridas:value value="72"/>
+<tridas:value value="72"/>
+<tridas:value value="9999"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.6</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.6</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.6</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.6</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>76</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1363</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1438</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="189"/>
+<tridas:value value="78"/>
+<tridas:value value="165"/>
+<tridas:value value="188"/>
+<tridas:value value="260"/>
+<tridas:value value="355"/>
+<tridas:value value="244"/>
+<tridas:value value="206"/>
+<tridas:value value="151"/>
+<tridas:value value="193"/>
+<tridas:value value="218"/>
+<tridas:value value="261"/>
+<tridas:value value="175"/>
+<tridas:value value="148"/>
+<tridas:value value="114"/>
+<tridas:value value="280"/>
+<tridas:value value="215"/>
+<tridas:value value="224"/>
+<tridas:value value="231"/>
+<tridas:value value="179"/>
+<tridas:value value="269"/>
+<tridas:value value="117"/>
+<tridas:value value="120"/>
+<tridas:value value="152"/>
+<tridas:value value="221"/>
+<tridas:value value="231"/>
+<tridas:value value="199"/>
+<tridas:value value="232"/>
+<tridas:value value="191"/>
+<tridas:value value="134"/>
+<tridas:value value="139"/>
+<tridas:value value="82"/>
+<tridas:value value="86"/>
+<tridas:value value="93"/>
+<tridas:value value="69"/>
+<tridas:value value="75"/>
+<tridas:value value="66"/>
+<tridas:value value="64"/>
+<tridas:value value="53"/>
+<tridas:value value="79"/>
+<tridas:value value="158"/>
+<tridas:value value="234"/>
+<tridas:value value="206"/>
+<tridas:value value="167"/>
+<tridas:value value="143"/>
+<tridas:value value="136"/>
+<tridas:value value="154"/>
+<tridas:value value="183"/>
+<tridas:value value="160"/>
+<tridas:value value="170"/>
+<tridas:value value="112"/>
+<tridas:value value="115"/>
+<tridas:value value="108"/>
+<tridas:value value="68"/>
+<tridas:value value="91"/>
+<tridas:value value="101"/>
+<tridas:value value="70"/>
+<tridas:value value="156"/>
+<tridas:value value="117"/>
+<tridas:value value="107"/>
+<tridas:value value="126"/>
+<tridas:value value="137"/>
+<tridas:value value="106"/>
+<tridas:value value="133"/>
+<tridas:value value="139"/>
+<tridas:value value="173"/>
+<tridas:value value="151"/>
+<tridas:value value="82"/>
+<tridas:value value="117"/>
+<tridas:value value="126"/>
+<tridas:value value="134"/>
+<tridas:value value="115"/>
+<tridas:value value="101"/>
+<tridas:value value="89"/>
+<tridas:value value="118"/>
+<tridas:value value="123"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.5</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.5</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.5</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.5</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>80</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>80</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1375</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1454</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="237"/>
+<tridas:value value="227"/>
+<tridas:value value="224"/>
+<tridas:value value="330"/>
+<tridas:value value="160"/>
+<tridas:value value="135"/>
+<tridas:value value="135"/>
+<tridas:value value="201"/>
+<tridas:value value="315"/>
+<tridas:value value="176"/>
+<tridas:value value="119"/>
+<tridas:value value="157"/>
+<tridas:value value="203"/>
+<tridas:value value="136"/>
+<tridas:value value="124"/>
+<tridas:value value="155"/>
+<tridas:value value="141"/>
+<tridas:value value="97"/>
+<tridas:value value="95"/>
+<tridas:value value="118"/>
+<tridas:value value="101"/>
+<tridas:value value="85"/>
+<tridas:value value="47"/>
+<tridas:value value="44"/>
+<tridas:value value="35"/>
+<tridas:value value="40"/>
+<tridas:value value="52"/>
+<tridas:value value="103"/>
+<tridas:value value="139"/>
+<tridas:value value="167"/>
+<tridas:value value="153"/>
+<tridas:value value="142"/>
+<tridas:value value="127"/>
+<tridas:value value="127"/>
+<tridas:value value="115"/>
+<tridas:value value="83"/>
+<tridas:value value="74"/>
+<tridas:value value="81"/>
+<tridas:value value="58"/>
+<tridas:value value="59"/>
+<tridas:value value="68"/>
+<tridas:value value="66"/>
+<tridas:value value="73"/>
+<tridas:value value="97"/>
+<tridas:value value="83"/>
+<tridas:value value="56"/>
+<tridas:value value="89"/>
+<tridas:value value="71"/>
+<tridas:value value="82"/>
+<tridas:value value="85"/>
+<tridas:value value="83"/>
+<tridas:value value="80"/>
+<tridas:value value="84"/>
+<tridas:value value="112"/>
+<tridas:value value="102"/>
+<tridas:value value="67"/>
+<tridas:value value="112"/>
+<tridas:value value="114"/>
+<tridas:value value="112"/>
+<tridas:value value="62"/>
+<tridas:value value="47"/>
+<tridas:value value="57"/>
+<tridas:value value="98"/>
+<tridas:value value="140"/>
+<tridas:value value="115"/>
+<tridas:value value="132"/>
+<tridas:value value="98"/>
+<tridas:value value="90"/>
+<tridas:value value="65"/>
+<tridas:value value="74"/>
+<tridas:value value="51"/>
+<tridas:value value="46"/>
+<tridas:value value="54"/>
+<tridas:value value="35"/>
+<tridas:value value="44"/>
+<tridas:value value="55"/>
+<tridas:value value="68"/>
+<tridas:value value="51"/>
+<tridas:value value="51"/>
+<tridas:value value="71"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.2</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.2</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.2</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.2</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>79</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>75</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1409</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1487</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="287"/>
+<tridas:value value="464"/>
+<tridas:value value="284"/>
+<tridas:value value="208"/>
+<tridas:value value="142"/>
+<tridas:value value="133"/>
+<tridas:value value="112"/>
+<tridas:value value="99"/>
+<tridas:value value="117"/>
+<tridas:value value="148"/>
+<tridas:value value="111"/>
+<tridas:value value="116"/>
+<tridas:value value="153"/>
+<tridas:value value="98"/>
+<tridas:value value="106"/>
+<tridas:value value="95"/>
+<tridas:value value="100"/>
+<tridas:value value="74"/>
+<tridas:value value="94"/>
+<tridas:value value="106"/>
+<tridas:value value="91"/>
+<tridas:value value="81"/>
+<tridas:value value="130"/>
+<tridas:value value="145"/>
+<tridas:value value="172"/>
+<tridas:value value="103"/>
+<tridas:value value="103"/>
+<tridas:value value="132"/>
+<tridas:value value="140"/>
+<tridas:value value="139"/>
+<tridas:value value="109"/>
+<tridas:value value="107"/>
+<tridas:value value="80"/>
+<tridas:value value="83"/>
+<tridas:value value="93"/>
+<tridas:value value="100"/>
+<tridas:value value="85"/>
+<tridas:value value="98"/>
+<tridas:value value="107"/>
+<tridas:value value="87"/>
+<tridas:value value="108"/>
+<tridas:value value="72"/>
+<tridas:value value="81"/>
+<tridas:value value="79"/>
+<tridas:value value="141"/>
+<tridas:value value="105"/>
+<tridas:value value="106"/>
+<tridas:value value="71"/>
+<tridas:value value="107"/>
+<tridas:value value="105"/>
+<tridas:value value="123"/>
+<tridas:value value="121"/>
+<tridas:value value="109"/>
+<tridas:value value="84"/>
+<tridas:value value="103"/>
+<tridas:value value="91"/>
+<tridas:value value="97"/>
+<tridas:value value="66"/>
+<tridas:value value="75"/>
+<tridas:value value="67"/>
+<tridas:value value="55"/>
+<tridas:value value="89"/>
+<tridas:value value="62"/>
+<tridas:value value="63"/>
+<tridas:value value="79"/>
+<tridas:value value="100"/>
+<tridas:value value="110"/>
+<tridas:value value="79"/>
+<tridas:value value="81"/>
+<tridas:value value="68"/>
+<tridas:value value="54"/>
+<tridas:value value="95"/>
+<tridas:value value="105"/>
+<tridas:value value="122"/>
+<tridas:value value="81"/>
+<tridas:value value="101"/>
+<tridas:value value="96"/>
+<tridas:value value="111"/>
+<tridas:value value="129"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_STMICHELDECOURS.1</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_STMICHELDECOURS.1</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_STMICHELDECOURS.1</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_STMICHELDECOURS.1</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_STMICHELDECOURS.1</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_STMICHELDECOURS.1</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_STMICHELDECOURS.1</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>103</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1367</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1469</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="304"/>
+<tridas:value value="555"/>
+<tridas:value value="389"/>
+<tridas:value value="349"/>
+<tridas:value value="296"/>
+<tridas:value value="349"/>
+<tridas:value value="326"/>
+<tridas:value value="385"/>
+<tridas:value value="243"/>
+<tridas:value value="137"/>
+<tridas:value value="88"/>
+<tridas:value value="223"/>
+<tridas:value value="206"/>
+<tridas:value value="175"/>
+<tridas:value value="149"/>
+<tridas:value value="233"/>
+<tridas:value value="282"/>
+<tridas:value value="197"/>
+<tridas:value value="170"/>
+<tridas:value value="181"/>
+<tridas:value value="189"/>
+<tridas:value value="231"/>
+<tridas:value value="225"/>
+<tridas:value value="256"/>
+<tridas:value value="237"/>
+<tridas:value value="170"/>
+<tridas:value value="110"/>
+<tridas:value value="131"/>
+<tridas:value value="179"/>
+<tridas:value value="277"/>
+<tridas:value value="234"/>
+<tridas:value value="165"/>
+<tridas:value value="117"/>
+<tridas:value value="75"/>
+<tridas:value value="73"/>
+<tridas:value value="65"/>
+<tridas:value value="94"/>
+<tridas:value value="158"/>
+<tridas:value value="114"/>
+<tridas:value value="118"/>
+<tridas:value value="113"/>
+<tridas:value value="131"/>
+<tridas:value value="122"/>
+<tridas:value value="134"/>
+<tridas:value value="109"/>
+<tridas:value value="81"/>
+<tridas:value value="64"/>
+<tridas:value value="67"/>
+<tridas:value value="75"/>
+<tridas:value value="68"/>
+<tridas:value value="71"/>
+<tridas:value value="70"/>
+<tridas:value value="75"/>
+<tridas:value value="67"/>
+<tridas:value value="91"/>
+<tridas:value value="68"/>
+<tridas:value value="73"/>
+<tridas:value value="60"/>
+<tridas:value value="57"/>
+<tridas:value value="62"/>
+<tridas:value value="49"/>
+<tridas:value value="73"/>
+<tridas:value value="24"/>
+<tridas:value value="57"/>
+<tridas:value value="80"/>
+<tridas:value value="68"/>
+<tridas:value value="79"/>
+<tridas:value value="52"/>
+<tridas:value value="51"/>
+<tridas:value value="69"/>
+<tridas:value value="68"/>
+<tridas:value value="83"/>
+<tridas:value value="86"/>
+<tridas:value value="74"/>
+<tridas:value value="80"/>
+<tridas:value value="58"/>
+<tridas:value value="61"/>
+<tridas:value value="65"/>
+<tridas:value value="51"/>
+<tridas:value value="58"/>
+<tridas:value value="55"/>
+<tridas:value value="34"/>
+<tridas:value value="42"/>
+<tridas:value value="62"/>
+<tridas:value value="48"/>
+<tridas:value value="37"/>
+<tridas:value value="39"/>
+<tridas:value value="29"/>
+<tridas:value value="31"/>
+<tridas:value value="38"/>
+<tridas:value value="53"/>
+<tridas:value value="57"/>
+<tridas:value value="45"/>
+<tridas:value value="50"/>
+<tridas:value value="32"/>
+<tridas:value value="27"/>
+<tridas:value value="41"/>
+<tridas:value value="36"/>
+<tridas:value value="54"/>
+<tridas:value value="39"/>
+<tridas:value value="36"/>
+<tridas:value value="43"/>
+<tridas:value value="81"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+</tridas:object>
+
+</tridas:project>
+</tridas:tridas>

@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------
+#  Donnees lourdes : elles se regenerent, ou elles sont a vous
+# ---------------------------------------------------------------
+*.npy
+*.npz
+*.pkl
+*.zip
+
+# Photos, ou qu'elles soient : plusieurs Go, et un seul JPG plein format
+# pese 40 Mo. Elles sont a vous, pas au depot.
+sample*/
+*.jpg
+*.JPG
+*.jpeg
+*.tif
+*.tiff
+*.arw
+*.ARW
+*.cr2
+*.nef
+*.dng
+
+# ---------------------------------------------------------------
+#  Referentiels : INCLUS dans le depot
+# ---------------------------------------------------------------
+# 46DENDRO porte la mention « Merci de citer les auteurs. Donnees
+# publiques » dans ses metadonnees TRiDaS : la redistribution est
+# permise, la citation est due. Voir referentiel/SOURCES.md.
+# L'ITRDB est du domaine public (NOAA / NCEI).
+# Le cache de lecture, regenerable :
+.cache_*.json
+# Les tableurs du dossier 46DENDRO ne font PAS partie de la base TRiDaS :
+# ce sont des feuilles de travail personnelles (tableaux croises,
+# regressions) et leurs metadonnees portent le nom de leur auteur. 18 Mo
+# sur 25. Retirez ces deux lignes pour les publier quand meme.
+referentiel/46DENDRO/*.xlsx
+
+# ---------------------------------------------------------------
+#  Sorties regenerables
+# ---------------------------------------------------------------
+diagnostic/
+livrables/*.png
+livrables/*.jpg
+livrables/*.jpeg
+
+# figures et images intermediaires
+travail*/apercu*
+travail*/*.png
+
+# ---------------------------------------------------------------
+#  Divers
+# ---------------------------------------------------------------
+__pycache__/
+*.pyc
+New folder/
+.vscode/
+.idea/

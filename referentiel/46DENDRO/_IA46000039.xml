@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<tridas:tridas xmlns:tridas="http://www.tridas.org/1.2.2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gml="http://www.opengis.net/gml">
+<tridas:project >
+<tridas:title>CAHORS (F-LOT) MAISON (12 RUE DAURADE) - Midi-Pyrenees</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">P_CAHORS (F-LOT) MAISON (12 RUE DAURADE)_OG__5YZKM</tridas:identifier>
+<tridas:createdTimestamp>2012-05-27T08:00:00Z</tridas:createdTimestamp>
+<tridas:lastModifiedTimestamp>2012-05-27T08:00:00Z</tridas:lastModifiedTimestamp>
+<tridas:comments>Merci de citer les auteurs. Données publiques, rapport d'analyse, justification de la construction et de la datation des chronologies, sur http://patrimoines.midipyrenees.fr/fileadmin/DOC_LIE/IVR73/IA46ANEX/IA46000039_01.pdf</tridas:comments>
+<tridas:type>DATING</tridas:type>
+<tridas:description>Maison du 3e quart du 13e siècle, 1275, rue Daurade à Cahors (Lot), région Midi-Pyrénées, notice descriptive : http://patrimoines.midipyrenees.fr/fr/rechercher/recherche-base-de-donnees/index.html?notice=IA46000039</tridas:description>
+<tridas:file xlink:href="CAHORS (F-LOT) MAISON (12 RUE DAURADE).txt" />
+<tridas:laboratory>
+<tridas:name>F - CEDRE - BESANCON</tridas:name>
+<tridas:address/>
+</tridas:laboratory>
+<tridas:category>BUILT HERITAGE</tridas:category>
+<tridas:investigator>PERRAULT (CHRISTOPHE)</tridas:investigator>
+<tridas:period>2010</tridas:period>
+<tridas:commissioner>http://patrimoines.midipyrenees.fr/</tridas:commissioner>
+<tridas:reference>RRRR</tridas:reference>
+
+
+<tridas:object>
+<tridas:title>CAHORS (F-LOT) MAISON (12 RUE DAURADE)</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">G_OG_5YZKM</tridas:identifier>
+<tridas:type>HOUSE</tridas:type>
+<tridas:location>
+<tridas:locationGeometry>
+<gml:Point srsName="WGS84">
+<gml:pos>1.4428613621544 44.4479439522181</gml:pos>
+</gml:Point>
+</tridas:locationGeometry>
+<tridas:locationType>location of use (static)</tridas:locationType>
+<tridas:locationPrecision>0.02</tridas:locationPrecision>
+<tridas:address>
+<tridas:addressLine1>MAISON 12 RUE DAURADE</tridas:addressLine1>
+<tridas:cityOrTown>CAHORS</tridas:cityOrTown>
+<tridas:country>FRANCE</tridas:country>
+</tridas:address>
+</tridas:location>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.3</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.3</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.3</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.3</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.3</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>45</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1194</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1238</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="75"/>
+<tridas:value value="168"/>
+<tridas:value value="327"/>
+<tridas:value value="280"/>
+<tridas:value value="344"/>
+<tridas:value value="202"/>
+<tridas:value value="382"/>
+<tridas:value value="419"/>
+<tridas:value value="411"/>
+<tridas:value value="380"/>
+<tridas:value value="261"/>
+<tridas:value value="391"/>
+<tridas:value value="440"/>
+<tridas:value value="505"/>
+<tridas:value value="439"/>
+<tridas:value value="438"/>
+<tridas:value value="469"/>
+<tridas:value value="534"/>
+<tridas:value value="423"/>
+<tridas:value value="388"/>
+<tridas:value value="383"/>
+<tridas:value value="363"/>
+<tridas:value value="361"/>
+<tridas:value value="361"/>
+<tridas:value value="299"/>
+<tridas:value value="326"/>
+<tridas:value value="404"/>
+<tridas:value value="363"/>
+<tridas:value value="344"/>
+<tridas:value value="359"/>
+<tridas:value value="368"/>
+<tridas:value value="363"/>
+<tridas:value value="377"/>
+<tridas:value value="423"/>
+<tridas:value value="356"/>
+<tridas:value value="389"/>
+<tridas:value value="311"/>
+<tridas:value value="339"/>
+<tridas:value value="289"/>
+<tridas:value value="289"/>
+<tridas:value value="264"/>
+<tridas:value value="233"/>
+<tridas:value value="159"/>
+<tridas:value value="126"/>
+<tridas:value value="131"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.6</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.6</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.6</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.6</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.6</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>67</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>64</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1188</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1254</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="292"/>
+<tridas:value value="406"/>
+<tridas:value value="463"/>
+<tridas:value value="557"/>
+<tridas:value value="510"/>
+<tridas:value value="261"/>
+<tridas:value value="267"/>
+<tridas:value value="280"/>
+<tridas:value value="496"/>
+<tridas:value value="405"/>
+<tridas:value value="379"/>
+<tridas:value value="314"/>
+<tridas:value value="423"/>
+<tridas:value value="411"/>
+<tridas:value value="459"/>
+<tridas:value value="350"/>
+<tridas:value value="279"/>
+<tridas:value value="261"/>
+<tridas:value value="180"/>
+<tridas:value value="174"/>
+<tridas:value value="142"/>
+<tridas:value value="136"/>
+<tridas:value value="120"/>
+<tridas:value value="118"/>
+<tridas:value value="123"/>
+<tridas:value value="107"/>
+<tridas:value value="85"/>
+<tridas:value value="117"/>
+<tridas:value value="89"/>
+<tridas:value value="110"/>
+<tridas:value value="86"/>
+<tridas:value value="89"/>
+<tridas:value value="79"/>
+<tridas:value value="94"/>
+<tridas:value value="73"/>
+<tridas:value value="80"/>
+<tridas:value value="72"/>
+<tridas:value value="66"/>
+<tridas:value value="80"/>
+<tridas:value value="78"/>
+<tridas:value value="69"/>
+<tridas:value value="75"/>
+<tridas:value value="68"/>
+<tridas:value value="85"/>
+<tridas:value value="75"/>
+<tridas:value value="85"/>
+<tridas:value value="74"/>
+<tridas:value value="70"/>
+<tridas:value value="66"/>
+<tridas:value value="62"/>
+<tridas:value value="77"/>
+<tridas:value value="78"/>
+<tridas:value value="85"/>
+<tridas:value value="69"/>
+<tridas:value value="99"/>
+<tridas:value value="88"/>
+<tridas:value value="66"/>
+<tridas:value value="74"/>
+<tridas:value value="69"/>
+<tridas:value value="67"/>
+<tridas:value value="92"/>
+<tridas:value value="107"/>
+<tridas:value value="124"/>
+<tridas:value value="121"/>
+<tridas:value value="105"/>
+<tridas:value value="102"/>
+<tridas:value value="104"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.2</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.2</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.2</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.2</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.2</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>32</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>30</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1213</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1244</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="245"/>
+<tridas:value value="331"/>
+<tridas:value value="323"/>
+<tridas:value value="247"/>
+<tridas:value value="252"/>
+<tridas:value value="238"/>
+<tridas:value value="260"/>
+<tridas:value value="251"/>
+<tridas:value value="231"/>
+<tridas:value value="317"/>
+<tridas:value value="244"/>
+<tridas:value value="294"/>
+<tridas:value value="286"/>
+<tridas:value value="303"/>
+<tridas:value value="457"/>
+<tridas:value value="362"/>
+<tridas:value value="504"/>
+<tridas:value value="272"/>
+<tridas:value value="443"/>
+<tridas:value value="469"/>
+<tridas:value value="446"/>
+<tridas:value value="466"/>
+<tridas:value value="459"/>
+<tridas:value value="331"/>
+<tridas:value value="282"/>
+<tridas:value value="376"/>
+<tridas:value value="365"/>
+<tridas:value value="422"/>
+<tridas:value value="375"/>
+<tridas:value value="327"/>
+<tridas:value value="300"/>
+<tridas:value value="405"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.9</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.9</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.9</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.9</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.9</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.9</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.9</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>71</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>64</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1203</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1273</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="555"/>
+<tridas:value value="467"/>
+<tridas:value value="554"/>
+<tridas:value value="460"/>
+<tridas:value value="459"/>
+<tridas:value value="313"/>
+<tridas:value value="369"/>
+<tridas:value value="391"/>
+<tridas:value value="396"/>
+<tridas:value value="340"/>
+<tridas:value value="407"/>
+<tridas:value value="311"/>
+<tridas:value value="353"/>
+<tridas:value value="338"/>
+<tridas:value value="220"/>
+<tridas:value value="239"/>
+<tridas:value value="222"/>
+<tridas:value value="240"/>
+<tridas:value value="216"/>
+<tridas:value value="210"/>
+<tridas:value value="196"/>
+<tridas:value value="201"/>
+<tridas:value value="174"/>
+<tridas:value value="162"/>
+<tridas:value value="217"/>
+<tridas:value value="190"/>
+<tridas:value value="208"/>
+<tridas:value value="175"/>
+<tridas:value value="159"/>
+<tridas:value value="208"/>
+<tridas:value value="226"/>
+<tridas:value value="206"/>
+<tridas:value value="186"/>
+<tridas:value value="192"/>
+<tridas:value value="185"/>
+<tridas:value value="204"/>
+<tridas:value value="165"/>
+<tridas:value value="206"/>
+<tridas:value value="174"/>
+<tridas:value value="152"/>
+<tridas:value value="153"/>
+<tridas:value value="139"/>
+<tridas:value value="143"/>
+<tridas:value value="111"/>
+<tridas:value value="100"/>
+<tridas:value value="115"/>
+<tridas:value value="143"/>
+<tridas:value value="123"/>
+<tridas:value value="106"/>
+<tridas:value value="91"/>
+<tridas:value value="115"/>
+<tridas:value value="112"/>
+<tridas:value value="104"/>
+<tridas:value value="112"/>
+<tridas:value value="91"/>
+<tridas:value value="116"/>
+<tridas:value value="85"/>
+<tridas:value value="104"/>
+<tridas:value value="114"/>
+<tridas:value value="97"/>
+<tridas:value value="110"/>
+<tridas:value value="138"/>
+<tridas:value value="112"/>
+<tridas:value value="89"/>
+<tridas:value value="107"/>
+<tridas:value value="91"/>
+<tridas:value value="141"/>
+<tridas:value value="120"/>
+<tridas:value value="147"/>
+<tridas:value value="127"/>
+<tridas:value value="73"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.8</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.8</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.8</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.8</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.8</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>39</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>37</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1193</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1231</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="363"/>
+<tridas:value value="339"/>
+<tridas:value value="330"/>
+<tridas:value value="373"/>
+<tridas:value value="314"/>
+<tridas:value value="283"/>
+<tridas:value value="233"/>
+<tridas:value value="264"/>
+<tridas:value value="367"/>
+<tridas:value value="357"/>
+<tridas:value value="332"/>
+<tridas:value value="306"/>
+<tridas:value value="297"/>
+<tridas:value value="222"/>
+<tridas:value value="186"/>
+<tridas:value value="204"/>
+<tridas:value value="118"/>
+<tridas:value value="139"/>
+<tridas:value value="168"/>
+<tridas:value value="155"/>
+<tridas:value value="279"/>
+<tridas:value value="212"/>
+<tridas:value value="236"/>
+<tridas:value value="195"/>
+<tridas:value value="198"/>
+<tridas:value value="187"/>
+<tridas:value value="194"/>
+<tridas:value value="181"/>
+<tridas:value value="185"/>
+<tridas:value value="187"/>
+<tridas:value value="175"/>
+<tridas:value value="202"/>
+<tridas:value value="176"/>
+<tridas:value value="192"/>
+<tridas:value value="219"/>
+<tridas:value value="253"/>
+<tridas:value value="237"/>
+<tridas:value value="193"/>
+<tridas:value value="204"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.7</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.7</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.7</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.7</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.7</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.7</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.7</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>65</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="complete">
+<tridas:nrOfSapwoodRings>57</tridas:nrOfSapwoodRings>
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1177</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1241</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="317"/>
+<tridas:value value="289"/>
+<tridas:value value="316"/>
+<tridas:value value="289"/>
+<tridas:value value="292"/>
+<tridas:value value="267"/>
+<tridas:value value="244"/>
+<tridas:value value="219"/>
+<tridas:value value="212"/>
+<tridas:value value="255"/>
+<tridas:value value="122"/>
+<tridas:value value="113"/>
+<tridas:value value="232"/>
+<tridas:value value="296"/>
+<tridas:value value="245"/>
+<tridas:value value="228"/>
+<tridas:value value="278"/>
+<tridas:value value="241"/>
+<tridas:value value="247"/>
+<tridas:value value="265"/>
+<tridas:value value="190"/>
+<tridas:value value="196"/>
+<tridas:value value="127"/>
+<tridas:value value="171"/>
+<tridas:value value="217"/>
+<tridas:value value="214"/>
+<tridas:value value="195"/>
+<tridas:value value="200"/>
+<tridas:value value="219"/>
+<tridas:value value="155"/>
+<tridas:value value="111"/>
+<tridas:value value="79"/>
+<tridas:value value="103"/>
+<tridas:value value="130"/>
+<tridas:value value="170"/>
+<tridas:value value="147"/>
+<tridas:value value="167"/>
+<tridas:value value="138"/>
+<tridas:value value="220"/>
+<tridas:value value="172"/>
+<tridas:value value="198"/>
+<tridas:value value="220"/>
+<tridas:value value="173"/>
+<tridas:value value="173"/>
+<tridas:value value="165"/>
+<tridas:value value="139"/>
+<tridas:value value="102"/>
+<tridas:value value="138"/>
+<tridas:value value="94"/>
+<tridas:value value="133"/>
+<tridas:value value="161"/>
+<tridas:value value="214"/>
+<tridas:value value="192"/>
+<tridas:value value="131"/>
+<tridas:value value="140"/>
+<tridas:value value="163"/>
+<tridas:value value="152"/>
+<tridas:value value="95"/>
+<tridas:value value="94"/>
+<tridas:value value="98"/>
+<tridas:value value="73"/>
+<tridas:value value="102"/>
+<tridas:value value="119"/>
+<tridas:value value="155"/>
+<tridas:value value="114"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+<tridas:element>
+<tridas:title>E_CAHORS.12DAURADE.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">E_CAHORS.12DAURADE.5</tridas:identifier>
+<tridas:type>BEAM</tridas:type>
+<tridas:taxon>Quercus</tridas:taxon>
+
+<tridas:sample>
+<tridas:title>S_CAHORS.12DAURADE.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">S_CAHORS.12DAURADE.5</tridas:identifier>
+<tridas:type>Unknown</tridas:type>
+<tridas:radius>
+<tridas:title>R_CAHORS.12DAURADE.5</tridas:title>
+<tridas:identifier domain="http://dendro-cedre.fr/">R_CAHORS.12DAURADE.5</tridas:identifier>
+<tridas:measurementSeries>
+<tridas:title>M_CAHORS.12DAURADE.5</tridas:title>
+<tridas:woodCompleteness>
+<tridas:ringCount>80</tridas:ringCount>
+<tridas:pith presence="complete"/>
+<tridas:heartwood presence="unknown"/>
+<tridas:sapwood presence="unknown">
+</tridas:sapwood>
+<tridas:bark presence="present"/>
+</tridas:woodCompleteness>
+<tridas:measuringMethod normalTridas="measuring platform"/>
+<tridas:interpretation>
+<tridas:firstYear suffix="AD" certainty="exact">1133</tridas:firstYear>
+<tridas:lastYear suffix="AD" certainty="exact">1212</tridas:lastYear>
+</tridas:interpretation>
+<tridas:values>
+<tridas:variable normalTridas="ring width"/>
+<tridas:unit normalTridas="1/100th millimetres"/>
+<tridas:value value="186"/>
+<tridas:value value="115"/>
+<tridas:value value="184"/>
+<tridas:value value="213"/>
+<tridas:value value="102"/>
+<tridas:value value="77"/>
+<tridas:value value="85"/>
+<tridas:value value="195"/>
+<tridas:value value="128"/>
+<tridas:value value="140"/>
+<tridas:value value="188"/>
+<tridas:value value="286"/>
+<tridas:value value="185"/>
+<tridas:value value="166"/>
+<tridas:value value="213"/>
+<tridas:value value="130"/>
+<tridas:value value="152"/>
+<tridas:value value="133"/>
+<tridas:value value="248"/>
+<tridas:value value="229"/>
+<tridas:value value="144"/>
+<tridas:value value="213"/>
+<tridas:value value="153"/>
+<tridas:value value="246"/>
+<tridas:value value="126"/>
+<tridas:value value="183"/>
+<tridas:value value="161"/>
+<tridas:value value="125"/>
+<tridas:value value="165"/>
+<tridas:value value="150"/>
+<tridas:value value="114"/>
+<tridas:value value="109"/>
+<tridas:value value="134"/>
+<tridas:value value="166"/>
+<tridas:value value="92"/>
+<tridas:value value="120"/>
+<tridas:value value="137"/>
+<tridas:value value="116"/>
+<tridas:value value="149"/>
+<tridas:value value="116"/>
+<tridas:value value="121"/>
+<tridas:value value="119"/>
+<tridas:value value="151"/>
+<tridas:value value="122"/>
+<tridas:value value="75"/>
+<tridas:value value="95"/>
+<tridas:value value="89"/>
+<tridas:value value="82"/>
+<tridas:value value="108"/>
+<tridas:value value="104"/>
+<tridas:value value="96"/>
+<tridas:value value="73"/>
+<tridas:value value="79"/>
+<tridas:value value="66"/>
+<tridas:value value="65"/>
+<tridas:value value="67"/>
+<tridas:value value="84"/>
+<tridas:value value="124"/>
+<tridas:value value="109"/>
+<tridas:value value="94"/>
+<tridas:value value="86"/>
+<tridas:value value="92"/>
+<tridas:value value="94"/>
+<tridas:value value="123"/>
+<tridas:value value="116"/>
+<tridas:value value="120"/>
+<tridas:value value="67"/>
+<tridas:value value="80"/>
+<tridas:value value="75"/>
+<tridas:value value="84"/>
+<tridas:value value="85"/>
+<tridas:value value="88"/>
+<tridas:value value="72"/>
+<tridas:value value="65"/>
+<tridas:value value="57"/>
+<tridas:value value="62"/>
+<tridas:value value="68"/>
+<tridas:value value="68"/>
+<tridas:value value="72"/>
+<tridas:value value="71"/>
+</tridas:values>
+</tridas:measurementSeries>
+</tridas:radius>
+</tridas:sample>
+
+
+</tridas:element>
+
+</tridas:object>
+
+</tridas:project>
+</tridas:tridas>

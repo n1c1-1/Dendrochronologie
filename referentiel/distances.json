@@ -1,0 +1,199 @@
+{
+ "origine": {
+  "code_postal": "24480",
+  "commune": "Le Buisson-de-Cadouin",
+  "lat": 44.8375,
+  "lon": 0.92
+ },
+ "sites": {
+  "IA46000118.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(41RueSouBiRouS) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4505420592076,
+   "lon": 1.44133260564702,
+   "km": 59.6
+  },
+  "IA46000123.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(63RueDoMiNiCi) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4449367163539,
+   "lon": 1.44282560568872,
+   "km": 60.1
+  },
+  "IA46000127.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(58RueDeLPeCH) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4469973962495,
+   "lon": 1.44148285697401,
+   "km": 59.9
+  },
+  "IA46000253.txt": {
+   "site": "CAHoRS(F-LoT)TouR(41RueSouBiRouS) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4505420592076,
+   "lon": 1.4414086720344,
+   "km": 59.6
+  },
+  "IA46000255.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(7RueMARoT) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4482484516795,
+   "lon": 1.44276281541756,
+   "km": 59.9
+  },
+  "IA46000256.txt": {
+   "site": "CAHORS (F-LOT) MAISON (25 RUE ST PRIEST) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4455711808618,
+   "lon": 1.44339393821107,
+   "km": 60.1
+  },
+  "IA46000266.txt": {
+   "site": "CABRERETS (F-LOT) CHATEAU - Midi-Pyrenees",
+   "ville": "CABRERETS",
+   "lat": 44.5043655165059,
+   "lon": 1.65397036615717,
+   "km": 68.9
+  },
+  "IA46100283.txt": {
+   "site": "uZeCH(F-LoT)MAiSoN - Midi-Pyrenees",
+   "ville": "UZECH",
+   "lat": 44.5909726402984,
+   "lon": 1.39461717739557,
+   "km": 46.5
+  },
+  "IA46101390.txt": {
+   "site": "FIGEAC (F-LOT) MAISON (24 RUE CAVIALE) - Midi-Pyrenees",
+   "ville": "FIGEAC",
+   "lat": 44.6089346154341,
+   "lon": 2.03271680689459,
+   "km": 91.5
+  },
+  "IA46101391.txt": {
+   "site": "LACAM D OURCET (F-LOT) GRANGE CRUCK (COURBOU)",
+   "ville": "LACAM D OURCET",
+   "lat": 44.8557099708202,
+   "lon": 2.00618284723128,
+   "km": 85.7
+  },
+  "IA46101392.txt": {
+   "site": "FLOIRAC (F-LOT) GRANGE CRUCK (LA MARTINIE SUD) - Midi-Pyrenees",
+   "ville": "FLOIRAC",
+   "lat": 44.9109702307923,
+   "lon": 1.65280600114799,
+   "km": 58.3
+  },
+  "IA46101393.txt": {
+   "site": "COURS (F-LOT) GRANGE CRUCK (ST MICHEL) - Midi-Pyrenees",
+   "ville": "COURS",
+   "lat": 44.5268857366136,
+   "lon": 1.51853489074821,
+   "km": 58.6
+  },
+  "IA46101394.txt": {
+   "site": "ST-MEDARD (F-LOT) GRANGE CRUCK (LE ROUERGOUX)",
+   "ville": "ST-MEDARD",
+   "lat": 44.5492777499785,
+   "lon": 1.28852120115698,
+   "km": 43.3
+  },
+  "IA46101395.txt": {
+   "site": "SALVIAC (F-LOT) GRANGE CRUCK (ROQUEBRUNE)",
+   "ville": "SALVIAC",
+   "lat": 44.6815790218528,
+   "lon": 1.25539847685783,
+   "km": 31.7
+  },
+  "IA46101397.txt": {
+   "site": "CAPDeNAC-Le-HAuT(F-LoT)MAiSoN(DeSGARDeS) - Midi-Pyrenees",
+   "ville": "CAPDENAC-LE-HAUT",
+   "lat": 44.5795041108299,
+   "lon": 2.06930500152985,
+   "km": 95.2
+  },
+  "IA46101398.txt": {
+   "site": "FiGeAC(F-LoT)MAiSoN(MuSeeCHAMPoLLioN) - Midi-Pyrenees",
+   "ville": "FIGEAC",
+   "lat": 44.6097664952848,
+   "lon": 2.03433641828296,
+   "km": 91.6
+  },
+  "IA46110047.txt": {
+   "site": "CAHORS (F-LOT) IMMEUBLE (9 IMPASSE DE LA CHARITE) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4465411746725,
+   "lon": 1.44398842496868,
+   "km": 60.1
+  },
+  "IA46110051.txt": {
+   "site": "CAHORS (F-LOT) MAISON (69 RUE DU BOUSQUET) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.447959387611,
+   "lon": 1.44147303196241,
+   "km": 59.8
+  },
+  "IA46110058.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(94-98RueCHATeAuDuRoi) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4488904516562,
+   "lon": 1.44198661722454,
+   "km": 59.8
+  },
+  "IA46110091.txt": {
+   "site": "CAHORS (F-LOT) MAISON (75 RUE MAROT) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4477189451323,
+   "lon": 1.44295931659252,
+   "km": 59.9
+  },
+  "IA46111030.txt": {
+   "site": "CAHORS (F-LOT) DEMEURE D ARMAGNAC - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4490216675653,
+   "lon": 1.44157619986057,
+   "km": 59.7
+  },
+  "_IA46000009.txt": {
+   "site": "CAHoRS(F-LoT)ARCHiDiACoNe - Midi-pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4468980008166,
+   "lon": 1.44363124084273,
+   "km": 60.0
+  },
+  "_IA46000018.txt": {
+   "site": "CAHORS (F-LOT) COLLEGE UNIVERSITAIRE PELEGRI - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4493723835228,
+   "lon": 1.4426754564739,
+   "km": 59.8
+  },
+  "_IA46000031.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(MJCiMPASSeCHARiTe) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4465411746725,
+   "lon": 1.44398842496868,
+   "km": 60.1
+  },
+  "_IA46000037.txt": {
+   "site": "CAHoRS(F-LoT)MAiSoN(71RueCHeVALBLANC) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4445544042294,
+   "lon": 1.44297797155889,
+   "km": 60.2
+  },
+  "_IA46000039.txt": {
+   "site": "CAHORS (F-LOT) MAISON (12 RUE DAURADE) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4479439522181,
+   "lon": 1.4428613621544,
+   "km": 59.9
+  },
+  "_IA46000043.txt": {
+   "site": "CAHORS (F-LOT) MAISON (46 RUE DONZELLE) - Midi-Pyrenees",
+   "ville": "CAHORS",
+   "lat": 44.4451684287974,
+   "lon": 1.44484491783101,
+   "km": 60.2
+  }
+ }
+}

@@ -1,0 +1,1022 @@
+{
+ "brit-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Rostrevor"
+ },
+ "brit001-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Ardara"
+ },
+ "brit002-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Bath"
+ },
+ "brit003-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Cappoquin"
+ },
+ "brit004-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Enniscorthy"
+ },
+ "brit005-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Glenluce"
+ },
+ "brit006-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Glen of the Downs"
+ },
+ "brit007-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Killarney"
+ },
+ "brit008-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Lockwood"
+ },
+ "brit009-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Lough Doon"
+ },
+ "brit010-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Ludlow"
+ },
+ "brit011-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Blickling"
+ },
+ "brit013-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Scorton"
+ },
+ "brit027-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Breen Wood"
+ },
+ "brit028-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Saintfield House"
+ },
+ "brit029-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Gloucester Blackfriars"
+ },
+ "brit030-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Aydon Castle"
+ },
+ "brit031-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bradfield"
+ },
+ "brit033-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Porter Brook"
+ },
+ "brit034-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bretton Lakes"
+ },
+ "brit035-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Brockadale"
+ },
+ "brit036-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Thorne Moors TM01 T24"
+ },
+ "brit040-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Garryland Wood"
+ },
+ "brit041-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Barons Court"
+ },
+ "brit042-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Shanes Castle"
+ },
+ "brit043-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Caledon Demesne"
+ },
+ "brit044-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Castle Coole"
+ },
+ "brit045-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Abbey Street  Kilkenny"
+ },
+ "brit046-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Arundel Square"
+ },
+ "brit047-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bakehouse Lane"
+ },
+ "brit053-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Sheffield, Bingham Park Wood and Endcliffe Wood"
+ },
+ "brit054-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Phoenix Park Dublin"
+ },
+ "brit055-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Belvoir Park Forest"
+ },
+ "brit056-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Seaforde Demesne"
+ },
+ "brit057-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Tollymore Forest Park"
+ },
+ "brit058-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Armagh Observatory"
+ },
+ "brit059-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Charlbury"
+ },
+ "brit060-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Yanworth"
+ },
+ "brit061-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Radley"
+ },
+ "brit062-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Salisbury"
+ },
+ "brit063-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Savernake"
+ },
+ "brit064-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Crabwood"
+ },
+ "brit065-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Blickling"
+ },
+ "brit066-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Felbrigg Hall"
+ },
+ "brit067-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Foxley Wood"
+ },
+ "brit068-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Hethersett"
+ },
+ "brit069-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Sotterley Park"
+ },
+ "brit071-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Woburn Abbey"
+ },
+ "brit072-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Lochwood"
+ },
+ "brit073-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Church of St Mary"
+ },
+ "brit074-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Abbey Gatehouse and Number 1 The Square"
+ },
+ "brit075-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bremhill Court"
+ },
+ "brit076-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bolsover Castle"
+ },
+ "brit077-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bretby Hall"
+ },
+ "brit078-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Codnor Castle"
+ },
+ "brit079-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Croome Court"
+ },
+ "brit080-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Dronfield Hall Barn"
+ },
+ "brit081-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Ely Cathedral"
+ },
+ "brit082-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Great Bidlake"
+ },
+ "brit083-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Breakspear House"
+ },
+ "brit084-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "107 Jermyn Street"
+ },
+ "brit085-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Manor Farm Barn"
+ },
+ "brit086-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Kilve Chantry"
+ },
+ "brit087-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Ledston Hall"
+ },
+ "brit088-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "The Bede House"
+ },
+ "brit089-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Morchard Bishop"
+ },
+ "brit090-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Salisbury Cathedral"
+ },
+ "brit091-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Abbey Church"
+ },
+ "brit092-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Church of St Mary Stockport"
+ },
+ "brit093-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Sydenham House"
+ },
+ "brit094-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Tattershall Castle"
+ },
+ "brit095-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Windsor Castle"
+ },
+ "brit096-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Furness Abbey, Cumbria"
+ },
+ "brit097-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "St Leonard's Church, Northamptonshire"
+ },
+ "brit098-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Great Tower at St Mary Magdalen College, Oxford"
+ },
+ "brit10-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Towy Valley"
+ },
+ "brit11-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Castle Howard"
+ },
+ "brit12-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Padley Wood"
+ },
+ "brit2-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Maentwrog"
+ },
+ "brit3-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Trichay St."
+ },
+ "brit4-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Oakley"
+ },
+ "brit5-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "King Arthur's Round Table  Winchester Castle"
+ },
+ "brit6-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Belfast"
+ },
+ "brit7-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Raemills"
+ },
+ "brit8-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Bishops House"
+ },
+ "brit9-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Seal House"
+ },
+ "fran001-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Chambord"
+ },
+ "fran002-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Foret de Chinon"
+ },
+ "fran003-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Fontainebleau"
+ },
+ "fran004-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Foret de Guines"
+ },
+ "fran005-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Foret d'Halatte (Both)"
+ },
+ "fran007-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Foret d'Halatte (Wet)"
+ },
+ "fran048-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Biscarosse B1 Pontenx P8 Landes de Gascogne"
+ },
+ "fran049-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Fontainebleau 2"
+ },
+ "fran050-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Rennes"
+ },
+ "germ001-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Odenthal Abt. 13"
+ },
+ "germ003-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Koln Abt. 48"
+ },
+ "germ004-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Barkhausen"
+ },
+ "germ005-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Hessisch-Oldendorf"
+ },
+ "germ006-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Hesslingen"
+ },
+ "germ007-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Varenholz"
+ },
+ "germ008-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Schwalenberger Wald"
+ },
+ "germ009-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Schaumburg"
+ },
+ "germ011-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Hamburg"
+ },
+ "germ012-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Schleswig"
+ },
+ "germ012l-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Schleswig"
+ },
+ "germ1-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Ebrach"
+ },
+ "germ150-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Hessen/Kellerwald dhk03"
+ },
+ "germ154-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Hessen/Kellerwald dhk08"
+ },
+ "germ155-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Hessen/Kellerwald dhk09"
+ },
+ "germ156-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Hessen/Kellerwald dhk10"
+ },
+ "germ157-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Hessen/Kellerwald dhk11"
+ },
+ "germ158-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Hessen/Kellerwald dhk12"
+ },
+ "germ165-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Siebengebirge drb06"
+ },
+ "germ166-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Siebengebirge drb07"
+ },
+ "germ168-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Kottenforst-Ville drb12"
+ },
+ "germ169-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Kottenforst-Ville drb13"
+ },
+ "germ170-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Kottenforst-Ville drb31"
+ },
+ "germ171-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Siebengebirge drb34"
+ },
+ "germ173-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Eifel dre01"
+ },
+ "germ178-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Eifel dre06"
+ },
+ "germ179-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Eifel dre07"
+ },
+ "germ181-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Eifel dre09"
+ },
+ "germ183-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Eifel dre11"
+ },
+ "germ191-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Haiger-Siegerland drh03"
+ },
+ "germ194-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Haiger-Siegerland drh06"
+ },
+ "germ195-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Julich drj01"
+ },
+ "germ196-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Julich drj03"
+ },
+ "germ197-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Koln-Bonner Bucht drk01"
+ },
+ "germ199-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Koln-Bonner Bucht drk03"
+ },
+ "germ200-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Oberbergisches Land drl02"
+ },
+ "germ202-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Oberbergisches Land drl04"
+ },
+ "germ203-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Munsterland drm04"
+ },
+ "germ204-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Niederrheinisches Tiefland drn01"
+ },
+ "germ205-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Niederrheinisches Tiefland drn20"
+ },
+ "germ207-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Nordrhein-Westfalen/Arnsberg dro02"
+ },
+ "germ218-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Blumberg"
+ },
+ "germ220-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Carlshof"
+ },
+ "germ222-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Holzkrug"
+ },
+ "germ226-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Dransfeld"
+ },
+ "germ300-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Odenthal  Abt. 17"
+ },
+ "germ6-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Oldenburg"
+ },
+ "ital018-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Monza (Milano)"
+ },
+ "ital019-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Corte Brugnatella (Piacenza)"
+ },
+ "ital020-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Pavia"
+ },
+ "ital021-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Gambolo (Pavia)"
+ },
+ "ital045-noaa.rwl": {
+  "nom": "Quercus cerris L.",
+  "code": "",
+  "site": "Abruzzo"
+ },
+ "ital052-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Morimondo"
+ },
+ "ital053-noaa.rwl": {
+  "nom": "Quercus rubra L.",
+  "code": "",
+  "site": "Morimondo"
+ },
+ "neth001-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "S-Hertogenbosch"
+ },
+ "neth002-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Cuyk Roman Bridge Across Meuse"
+ },
+ "neth003-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Deventer Ship Timbers used as Rivetments"
+ },
+ "neth004-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Dordrecht de Waag Building Foundations"
+ },
+ "neth005-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Empel Village"
+ },
+ "neth006-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Gennep 2 Wells in Village"
+ },
+ "neth007-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Groningen  Wolters Noordhof Complex Timbers"
+ },
+ "neth008-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Hoorn Bruyntje Complex Foundation Timbers"
+ },
+ "neth009-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Nieuwehoorn/Spijkenisse Farmhouse"
+ },
+ "neth010-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Oss-Ussen Roman Village (Houses and Wells)"
+ },
+ "neth011-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Voorburg Forum Hadriani Well"
+ },
+ "neth012-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Velsen Roman Fortress Velsen I Harbour Jetty"
+ },
+ "neth013-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Valkenburg Z.H. Roman Road  2nd Building Phase"
+ },
+ "neth014-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Kerkrade Abbey Rolduc Roof Timbers"
+ },
+ "neth015-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Maastricht Dominican Church Roof Timbers"
+ },
+ "neth016-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Maastricht St. Jan's Church Roof Timbers"
+ },
+ "neth017-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Oegstgeest  House Endegeer Roof Timbers"
+ },
+ "neth018-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Maastricht Onze Lieve Vrouwen Church"
+ },
+ "neth019-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Abcoude/Baambrugge Subfossil Oaks"
+ },
+ "neth030-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Mattemburgh Sub-dominant Trees"
+ },
+ "spai064-noaa.rwl": {
+  "nom": "Quercus faginea Lam.",
+  "code": "",
+  "site": "Pico del Aguila"
+ },
+ "spai065-noaa.rwl": {
+  "nom": "Quercus faginea Lam.",
+  "code": "",
+  "site": "Arguis"
+ },
+ "spai066-noaa.rwl": {
+  "nom": "Quercus faginea Lam.",
+  "code": "",
+  "site": "Nueno"
+ },
+ "spai067-noaa.rwl": {
+  "nom": "Quercus faginea Lam.",
+  "code": "",
+  "site": "Alcubierre"
+ },
+ "swit208-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Rheinau"
+ },
+ "swit213-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Etang du Milieu, Bois-des Boulats"
+ },
+ "swit216-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Saueinschlag"
+ },
+ "swit217-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Saueinschlag"
+ },
+ "swit218-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Biolley"
+ },
+ "swit230-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Cavergno"
+ },
+ "swit232-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "unt.Bremgartenstrasse"
+ },
+ "swit233-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "unt.Bremgartenstrasse"
+ },
+ "swit235-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Stadtfohren"
+ },
+ "swit243-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Frischenez"
+ },
+ "swit250-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Haslenau"
+ },
+ "swit251-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Haslenau"
+ },
+ "swit262-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Jussy JS"
+ },
+ "swit264-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Jussy JU"
+ },
+ "swit270-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Ruschein GR La Caglia"
+ },
+ "swit271-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Tamins GR Eichwald"
+ },
+ "swit317-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Boulex"
+ },
+ "swit318-noaa.rwl": {
+  "nom": "Quercus robur L. = Quercus pendunculata Ehrl.",
+  "code": "",
+  "site": "Boulex"
+ },
+ "swit335-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Sihlwald"
+ },
+ "swit346-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Cugnasco"
+ },
+ "swit346e-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Cugnasco"
+ },
+ "swit346l-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Cugnasco"
+ },
+ "swit357-noaa.rwl": {
+  "nom": "Quercus pubescens Willd.",
+  "code": "",
+  "site": "Salgesch"
+ },
+ "swit357e-noaa.rwl": {
+  "nom": "Quercus pubescens Willd.",
+  "code": "",
+  "site": "Salgesch"
+ },
+ "swit357l-noaa.rwl": {
+  "nom": "Quercus pubescens Willd.",
+  "code": "",
+  "site": "Salgesch"
+ },
+ "swit359-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Vordemwald"
+ },
+ "swit361-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Wengimoos"
+ },
+ "swit362-noaa.rwl": {
+  "nom": "Quercus spp. L.",
+  "code": "",
+  "site": "Eichbuhl"
+ },
+ "swit364-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Urdorf"
+ },
+ "swit364e-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Urdorf"
+ },
+ "swit364l-noaa.rwl": {
+  "nom": "Quercus petraea (Matt.) Liebl. = Quercus sessiliflora Salisb.",
+  "code": "",
+  "site": "Urdorf"
+ }
+}

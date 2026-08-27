@@ -1,0 +1,14 @@
+# datation sample04 — dernier cerne 1439, serie 1405 - 1439
+# rayons : sample04_20260823_1302, sample04_20260823_1455, sample04_20260823_1459
+# recouvrement min 28, seuil t 3.5
+# test de hasard : score atteint dans 5.0 % des 200 substituts
+t,glk,recouvrement,serie,fichier,debut,fin
+7.067,62.12,33,"CDOM.4",IA46000123.txt,1386,1482
+5.839,81.82,33,"C.AR.8",_IA46000009.txt,1405,1525
+4.872,73.33,30,"C.AR.18",_IA46000009.txt,1409,1527
+4.279,78.79,33,"C.AR.15",_IA46000009.txt,1372,1514
+3.932,69.70,33,"Cabrerets.Chateau.13",IA46000266.txt,1377,1484
+3.730,66.67,33,"Cabrerets.Chateau.1",IA46000266.txt,1360,1492
+3.668,84.85,33,"Cabrerets.Chateau.2",IA46000266.txt,1376,1460
+3.665,63.64,33,"115RN5",IA46000256.txt,1395,1483
+3.641,56.06,33,"115RN26",IA46000256.txt,1358,1463
