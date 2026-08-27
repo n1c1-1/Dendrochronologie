@@ -215,9 +215,14 @@ E += [P("2. Matériel et méthodes", "h1"),
     "progressifs. La vue portant la règle est exclue de la fusion, son "
     "réglet très contrasté se plaquant sinon sur le bois."), P(
     "Le rayon est ensuite déroulé en une bande droite. Les limites de cernes "
-    "y sont pré-détectées puis corrigées manuellement, le marqueur étant "
-    "placé au bord interne de la bande de gros pores du bois de printemps, "
-    "le chêne étant à zones poreuses.")]
+    "y sont pré-détectées automatiquement, puis systématiquement corrigées à "
+    "la main. Le chêne étant à zones poreuses, la rangée de gros vaisseaux "
+    "du bois de printemps apparaît sombre sur une surface poncée, tandis que "
+    "le bois dense de fin d'été de l'année précédente apparaît clair : le "
+    "marqueur est posé à la fin de cette zone claire, là où le bois "
+    "s'assombrit. Les cernes incertains sont signalés comme tels ; la "
+    "procédure de datation teste alors toutes les combinaisons de leur "
+    "retrait.")]
 
 E += [KeepTogether(figure("papier_fig1_poutres.jpg", COL,
             "<b>Figure 1.</b> Les deux poutres datées, avec les rayons "

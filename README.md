@@ -368,18 +368,59 @@ le bout du rayon. « Calibrer l'échelle » bascule sur la vue à la règle ;
 cliquez deux graduations et saisissez la distance réelle. L'appareil n'ayant
 pas bougé, les coordonnées valent pour toutes les vues.
 
-**Écran 2 — mesurer les cernes.** Le rayon est déroulé en bande horizontale.
-« Auto-détection » place une première proposition, à corriger à la souris :
-glisser pour déplacer, clic pour ajouter, clic droit pour supprimer.
+**Écran 2 — mesurer les cernes.** Le rayon est déroulé en une bande
+horizontale, moelle à gauche, écorce à droite. Sous l'image, un profil de
+contraste accompagne la lecture : chaque creux y correspond à une limite de
+cerne.
 
-> **Où placer le marqueur ?** Sur la limite de cerne, c'est-à-dire au bord
-> interne — côté moelle — de la bande de gros pores clairs du bois de
-> printemps. Le chêne est à zones poreuses : chaque printemps il forme une
-> rangée de gros vaisseaux, bien visible, qui marque le début de l'année.
+> **Où cliquer ?** **À la fin de la zone claire**, là où commence la bande
+> sombre et poreuse. Le chêne est à zones poreuses : chaque printemps il
+> forme une rangée de gros vaisseaux, qui apparaît en sombre sur une surface
+> poncée, tandis que le bois dense de fin d'été de l'année précédente
+> apparaît clair. La limite entre deux années se trouve donc à la jonction
+> des deux — au bord de la zone claire, juste avant que le bois ne
+> s'assombrisse.
+>
+> Ce qui compte surtout est de **s'y tenir d'un cerne à l'autre** : une
+> convention appliquée uniformément donne les mêmes largeurs, donc la même
+> datation.
 
-Un cerne douteux se marque comme tel (double-clic) : la datation testera
-l'hypothèse d'un cerne en trop. **Mesurez deux ou trois rayons** dans des
-directions différentes — c'est le meilleur investissement possible.
+*Auto-détection.* Le bouton **AUTO-DÉTECTION** place une première série de
+marqueurs, destinée à être corrigée. L'outil moyenne une bande de part et
+d'autre de la ligne de référence pour en tirer un profil de luminosité,
+retire les variations lentes puis normalise par le contraste local — ce qui
+rend comparables une zone bien éclairée et une zone dans l'ombre. Il repère
+ensuite les lignes les plus sombres, espacées d'au moins un demi-millimètre,
+et remonte pour chacune jusqu'à la pente la plus raide qui y mène : le
+marqueur est ainsi posé à la fin de la zone claire, selon la règle ci-dessus.
+La détection s'arrête au bord du bois.
+
+Elle se trompe régulièrement — cernes très serrés fondus en un seul, nœuds,
+zones d'ombre. **C'est un point de départ, pas un résultat.** Reprenez tout à
+la souris : glisser pour déplacer un marqueur, clic pour en ajouter un, clic
+droit pour en supprimer. « Annuler » revient en arrière pas à pas.
+
+Les marqueurs sont colorés pour guider la relecture : **rouge** pour un cerne
+ordinaire, **jaune** tous les dix cernes pour se repérer dans le comptage,
+**magenta** quand la largeur sort de l'intervalle 0,4 – 3,2 mm, ce qui
+signale souvent un cerne oublié ou un marqueur en trop.
+
+*Cernes douteux.* Un cerne dont vous n'êtes pas sûr — trop fin, interrompu,
+peut-être un faux cerne — ne doit être ni supprimé ni accepté en silence :
+**marquez-le comme douteux**. Sélectionnez-le d'un clic puis utilisez
+**Marquer / démarquer** (ou double-cliquez dessus directement). Il s'affiche
+alors en **orange tireté**, et **Douteux suivant** permet de circuler d'un
+douteux à l'autre pour les revoir avant d'enregistrer.
+
+Ce marquage n'est pas décoratif : à la datation, l'outil essaie **toutes les
+combinaisons** de retrait des cernes douteux. Avec trois douteux, il teste
+donc les huit séries possibles, et retient le calage qui ressort. C'est la
+façon propre de traiter un doute — plutôt que de trancher soi-même au risque
+de décaler toute la chronologie d'un an.
+
+**Mesurez deux ou trois rayons** dans des directions différentes : c'est le
+meilleur investissement possible, et le seul contrôle indépendant de votre
+comptage.
 
 **Écran 3 — dater.** Vous cochez les rayons à combiner ; l'outil affiche leur
 accord deux à deux, le seuil de hasard correspondant, et vérifie que les
